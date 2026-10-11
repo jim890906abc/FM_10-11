@@ -1,0 +1,16 @@
+# Execution and backtest semantics (docs/SPEC.md sections 4-6). All times America/New_York.
+timezone: America/New_York
+session_open: "18:00"          # CME Globex open (previous calendar day). Night session IS allowed (user, 2026-10-11).
+maintenance: ["17:00", "18:00"]
+entry_cutoff: "15:40"          # no new entries at or after this time
+force_flat: "15:50"            # every position is closed by 15:50 ET, before the 16:00 ET US equity close (Topstep)
+risk_per_trade_usd: 500        # qty = floor(500 / (stop distance $ per contract + round-trip cost per contract))
+max_contracts: 50              # account cap (verify with the Topstep account plan)
+entry: next_bar_open           # signal computed on bar t close -> market entry at bar t+1 open
+slippage_ticks_per_side: 1     # cost model v1; v2 is calibrated from TBBO (task T-104)
+take_profit_trade_through_ticks: 1   # a limit take-profit fills only if price trades 1 tick beyond it
+same_bar_collision: stop_first # if stop and target are both touched inside one bar, assume the stop
+gap_through_stop: next_bar_open
+avoid_windows:                 # no entries / forced exit around settlements unless a family targets them
+  MGC: [["13:28", "13:31"]]
+  MCL: [["14:27", "14:31"]]

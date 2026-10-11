@@ -1,0 +1,9 @@
+# Trading is MICRO ONLY (ADR-0003 section 10). Full-size roots are research-only (longer history, same price
+# level); costs, slippage and sizing are always computed with the micro's tick value.
+# commission_rt = round-trip commission + fees per contract in USD (Topstep schedule as of 2026-10; verify).
+MNQ: {tick: 0.25, tick_value: 0.50, commission_rt: 1.22, research_root: NQ, asset_class: equity_index}
+MES: {tick: 0.25, tick_value: 1.25, commission_rt: 1.22, research_root: ES, asset_class: equity_index}
+MYM: {tick: 1.0,  tick_value: 0.50, commission_rt: 1.22, research_root: YM, asset_class: equity_index}
+M2K: {tick: 0.1,  tick_value: 0.50, commission_rt: 1.22, research_root: RTY, asset_class: equity_index}  # commission: verify
+MGC: {tick: 0.1,  tick_value: 1.00, commission_rt: 1.92, research_root: GC, asset_class: metals}
+MCL: {tick: 0.01, tick_value: 1.00, commission_rt: 1.72, research_root: CL, asset_class: energy, min_hold_min: 60}

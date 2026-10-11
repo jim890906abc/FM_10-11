@@ -1,0 +1,11 @@
+# Data zones (ADR-0003 section 4). Dates are CME session dates (NY 18:00 open -> next calendar date).
+# Only the gatekeeper (src/fm3/gate) may load V, H or F. Agents and research code see DEV only.
+dev: {start: 2010-06-01, end: 2023-12-31}
+v:   {start: 2024-01-01, end: 2025-06-30}
+h:   {start: 2025-07-01, end: 2026-06-30}
+f:   {start: 2026-07-01, end: null}
+# Sessions excluded everywhere: Databento degraded days and the following session (judge review, ADR-0003).
+excluded_sessions: [2020-02-27, 2020-02-28, 2020-03-02, 2020-06-30, 2020-07-01, 2020-07-02]
+# Instrument-specific exclusions.
+excluded_ranges:
+  MCL: [[2021-07-12, 2021-07-16]]   # launch week, illiquid
