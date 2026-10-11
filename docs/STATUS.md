@@ -12,6 +12,12 @@
 - ❌ 跑任何策略回測或查看策略績效：要等 T-103 切出封存區、T-107 K0 校準通過、T-108 守門程式完成。
 - ❌ 讀 `data/vault/` 或 DEV 區以外的數據（只有 gate 可以）。
 
+## 先導測試結果（2026-10-11）
+- 用現有數據（MNQ、MYM，只用 DEV 區 2019-05～2023-12）跑了事先登記的 25 個試驗 → [報告](../reports/pilot_20261011/REPORT.md)。
+- **結論：P1 開盤延伸回歸、P2 跳空回補、P3 大跌後夜盤反轉的「簡單版」都沒有生命跡象**（最大 t＝0.55；勝率約 43～64%，平均淨 R 多為負）。P4 收盤動能（校準錨點）在 2019–2023 的 MNQ 也沒有出現。
+- P2 在 MYM 有 3 個變體 t ≤ −2（回補方向虧錢）；反過來做是看到結果後的新假說，若要測必須另外登記並計入試驗數。
+- 下一步待使用者決定（見「待決事項」第 3 項）。
+
 ## 進行中
 **對抗審查**（詳情見 [docs/reviews/2026-10-11-adversarial/](reviews/2026-10-11-adversarial/README.md)）
 | 階段 | 狀態 |
@@ -31,6 +37,8 @@
    - 微型合約最近 1 年的 `tbbo`（或 `mbp-1`）與 `trades`（成本與滑價校準）。
    - 每批數據附 `metadata.json`、`condition.json`；放進 Google Drive 後，主 session 會建 `data_manifest/` 與下載驗證。
 
+3. **先導測試沒有生命跡象後的方向**：(a) 第二輪先導（事先登記：加劑量／狀態篩選的版本、黃金與原油結算窗口、跳空延續、其他時段）；(b) 工程任務照常平行進行；(c) 重新檢討目標（例如持倉時間或勝率門檻）。
+
 ## 已完成
 - 2026-10-11：舊數據核對（Databento 原始檔 ↔ B-ADJ 逐分鐘 100% 一致；對 TradingView 日線扣除固定偏差後約 98.7% 全對）→ [報告](research/2026-10-11/data_audit_report.md)
 - 2026-10-11：Google Drive 備份與本機逐位元組相同；建立 `scripts/fetch_data.py`（含 sha256 驗證）→ [DATA.md](DATA.md)
@@ -39,5 +47,6 @@
 - 2026-10-11：新目標可行性研究 → [報告](research/2026-10-11/new_goal_feasibility_research.md)
 - 2026-10-11：FM v3 設計提案 → [HTML](design/fm_v3.html)、[Markdown](design/FACTOR_MINIER_V3_DESIGN.md)（核心已被對抗審查否決，改為歷史提案）
 - 2026-10-11：跨模型對抗審查（盲測 → 交叉攻擊 → 雙裁判）→ [紀錄](reviews/2026-10-11-adversarial/README.md)、[圖解報告](reviews/2026-10-11-adversarial/report.html)、[ADR-0003](decisions/0003-final-architecture.md)（Accepted）
+- 2026-10-11：先導測試（25 個試驗，DEV 區）→ 沒有生命跡象 → [報告](../reports/pilot_20261011/REPORT.md)
 - 2026-10-11：開發骨架與規格：`src/fm3`（共享契約 `schemas.py`）、`config/`、CI、SPEC、COLLABORATION、13 個任務檔
 - 2026-10-11：本機清理 Factor Minier v2（約 22.7 GB），只保留前測策略與其紀錄 → [清單](../archive/2026-10-11-session-01/fm_cleanup/)
