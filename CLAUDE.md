@@ -14,21 +14,23 @@
 ## 2. 開工流程（每個 session 都一樣）
 1. 讀完本檔 → 讀 [docs/STATUS.md](docs/STATUS.md)（**唯一的進度來源**）→ 讀 STATUS 指到的文件。
 2. 看 STATUS 的「**現在允許的工作**」。不在清單上的事不要做。
-3. 從「**任務清單**」領最上面一個「待辦」且前置條件已完成的任務；在 STATUS 把它標成「進行中（session／日期／分支）」，先 commit 這個認領。
-4. 分支：Agent Hub 會綁定分支，**就用綁定的分支**；Claude Code／Codex 從目前的基準分支（見 STATUS「基準分支」）開 `feat/<任務ID>-<簡短名稱>`。
-5. 做完：跑測試與檢查 → 更新 STATUS（任務狀態、下一步、待決事項）→ 依 [docs/handoffs/TEMPLATE.md](docs/handoffs/TEMPLATE.md) 寫交接 → 小而清楚的 commit → push →（Claude Code／Codex）開 PR。
-6. 需要使用者決定的事：寫進 STATUS「待決事項」並**停下來問**，不要猜。
+3. 開發規格讀 [docs/SPEC.md](docs/SPEC.md)；協作規則讀 [docs/COLLABORATION.md](docs/COLLABORATION.md)。
+4. 從 [docs/tasks/](docs/tasks/README.md) 領一個「待辦」、前置任務已合併、而且沒有 open PR 的任務：**認領＝開 draft PR**（標題 `[T-xxx] ...`，先用 `gh pr list --state open` 確認沒人領）。
+5. 分支：Agent Hub 會綁定分支，**就用綁定的分支**；Claude Code／Codex 從基準分支（見 STATUS）開 `feat/T-xxx-<簡短英文>`。**只改任務檔列出的 owned paths**；共享檔案走 `[contract]` PR。
+6. 做完：`ruff check .`、`pytest` → 依 [docs/handoffs/TEMPLATE.md](docs/handoffs/TEMPLATE.md) 寫交接 → 任務檔狀態改「待審查」→ PR 轉 Ready → 由另一個 session 審查後 Squash and merge。
+7. 需要使用者決定的事：寫進 STATUS「待決事項」並**停下來問**，不要猜。
 
 Claude Code 可用斜線指令：`/next`（照上面流程領任務）、`/handoff`（收尾與交接）。
+開發環境：`python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"`，之後 `.venv/bin/ruff check .`、`.venv/bin/pytest`。
 
 ## 3. 硬規則（違反＝該工作作廢）
 1. **機密不進 repo**：API key、token、帳號資訊、`.env`、TopstepX／Databento 憑證都不得寫進任何檔案或 commit 訊息。
 2. **數據不進 git**：`data/` 已忽略；用 `python3 scripts/fetch_data.py` 取得（見 [docs/DATA.md](docs/DATA.md)）。
-3. **封存期（holdout）**：在 docs/decisions 正式記錄封存切分**之前，不得對任何數據跑探索性回測或查看策略績效**。記錄之後，封存期數據只有「發佈流程」能讀；任何 agent 不得讀取、統計或畫圖。
+3. **封存期（holdout）**：區域定義在 `config/zones.yaml`（DEV ≤ 2023-12、V、H、F）。**任何 session 都不得讀 `data/vault/` 或 DEV 以外的數據**；只有守門程式 `src/fm3/gate` 能讀。T-103 把封存區切出之前，不得跑任何策略回測或查看策略績效。
 4. **試驗帳本**：帳本建好後，每一次策略評估（含參數變體、不同標的、失敗的嘗試）都必須寫入，不得繞過。
 5. **價格尺度**：百分比、ATR、距離類特徵一律用**原始合約價**；B-ADJ 調整價只用於連續圖與跨換月損益。
 6. **已知數據問題**：2020-02-28、2020-06-30／07-01 是 Databento 缺口，要標記排除；MGC 只用 2020 年後；MCL 上市第一週（2021-07-12～16）丟棄。
-7. **設計定案前不實作**：[ADR-0003](docs/decisions/0003-final-architecture.md) 不是 Accepted 之前，不寫策略、研究引擎或回測程式。
+7. **照規格做**：架構以 [ADR-0003](docs/decisions/0003-final-architecture.md)（Accepted）與 [SPEC](docs/SPEC.md) 為準；績效標準＝每支策略勝率 ≥ 65%、淨 EV > 0（目標 ≥ 0.2R）、每筆 $500 風險、只做微型、15:50 ET 前平倉（夜盤可交易）。未經登記的規格不得正式評估。
 8. **不碰舊系統**：本機 `/home/test/Codex/factor_minier_topstepx_paper`（前測中的舊策略）不屬於本 repo，只能讀。
 9. **數字可重現**：報告裡的每個數字都要能用 repo 內的程式重算，並寫明數據版本與期間。
 10. **不改歷史**：不 force-push、不改寫已推送的 commit。
@@ -45,7 +47,10 @@ Claude Code 可用斜線指令：`/next`（照上面流程領任務）、`/hando
 ```
 CLAUDE.md / AGENTS.md / README.md
 docs/
-  STATUS.md            進度、允許的工作、任務清單、待決事項（唯一進度來源）
+  STATUS.md            進度、允許的工作、待決事項（唯一進度來源）
+  SPEC.md              開發規格：模組、契約、交易規則、引擎語義、統計定義
+  COLLABORATION.md     多 session 協作：認領、owned paths、審查、合併
+  tasks/               每個任務一個檔案（owned paths、介面、驗收條件）
   GOAL.md              目標、限制、成本、標的
   ROADMAP.md           里程碑（草案，ADR-0003 後定稿）
   DATA.md              數據來源、品質核對結果、已知問題、取得方式
@@ -54,6 +59,12 @@ docs/
   reviews/             對抗審查（提示詞、各模型答案、裁決）
   research/2026-10-11/ 數據核對、舊策略審核、機制評估、可行性研究
   handoffs/            每個 session 的交接
+src/fm3/              程式（schemas.py＝共享契約；各模組一個子套件）
+config/                instruments／zones／execution 設定
+tests/                 單元測試（CI：.github/workflows/ci.yml）
+registry/              假說登記簿與試驗帳本（只追加）
+research/mechanism_cards/  機制卡
+reports/               報告
 scripts/fetch_data.py  從 Google Drive 下載並驗證數據到 data/
 data_manifest/         數據備份的檔案清單與 sha256
 archive/               2026-10-11 審核用的腳本與輸出（歷史紀錄，不是新系統的程式）
