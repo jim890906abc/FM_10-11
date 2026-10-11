@@ -37,7 +37,7 @@
    - 微型合約最近 1 年的 `tbbo`（或 `mbp-1`）與 `trades`（成本與滑價校準）。
    - 每批數據附 `metadata.json`、`condition.json`；放進 Google Drive 後，主 session 會建 `data_manifest/` 與下載驗證。
 
-3. **先導測試沒有生命跡象後的方向**：(a) 第二輪先導（事先登記：加劑量／狀態篩選的版本、黃金與原油結算窗口、跳空延續、其他時段）；(b) 工程任務照常平行進行；(c) 重新檢討目標（例如持倉時間或勝率門檻）。
+3. **先導測試沒有生命跡象後的方向**：主 session 提議 [ADR-0004](decisions/0004-search-with-target-level-threshold.md)（用目標等級門檻重新開放 Factor Minier 式大規模搜尋，與機制家族並行）＋第二輪先導；工程任務 T-101～T-106 不受影響，照常平行進行。
 
 ## 已完成
 - 2026-10-11：舊數據核對（Databento 原始檔 ↔ B-ADJ 逐分鐘 100% 一致；對 TradingView 日線扣除固定偏差後約 98.7% 全對）→ [報告](research/2026-10-11/data_audit_report.md)
