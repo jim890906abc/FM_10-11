@@ -1,0 +1,13 @@
+data/
+*.parquet
+*.zip
+*.part
+.env
+.env.*
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
