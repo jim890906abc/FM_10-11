@@ -5,14 +5,15 @@
 第三代 Factor Minier：一套用 AI agent 放大「正確研究方法」的量化策略研發系統，目標是產出 CME 期貨當沖策略組合（勝率 ≥ 65%、扣成本後正期望值、組合每年 ≥ 300 筆）。
 
 ## 目前狀態
-**P0 設計定案中**：FM v3 設計提案正在接受跨模型對抗審查（Fable 5.1 與 Opus 5.5，max 推理強度），結論出來後寫成 ADR-0003，才開始實作。詳見 [docs/STATUS.md](docs/STATUS.md)。
+**P0 設計定案，等使用者回覆**：跨模型對抗審查已完成，兩位獨立裁判一致建議「機制優先的研究工廠」，不以改良版 Factor Minier 為核心 → [ADR-0003](docs/decisions/0003-final-architecture.md)。詳見 [docs/STATUS.md](docs/STATUS.md)。
 
 ## 從哪裡開始讀
 | 想知道 | 文件 |
 |---|---|
 | 目標與限制 | [docs/GOAL.md](docs/GOAL.md) |
 | 現在做到哪、下一步 | [docs/STATUS.md](docs/STATUS.md) |
-| 設計提案（圖解） | [docs/design/fm_v3.html](docs/design/fm_v3.html)（下載後用瀏覽器開）／[Markdown 版](docs/design/FACTOR_MINIER_V3_DESIGN.md) |
+| 最終架構（建議定案） | [ADR-0003](docs/decisions/0003-final-architecture.md)、[ROADMAP v1](docs/ROADMAP.md) |
+| 早期設計提案（歷史） | [fm_v3.html](docs/design/fm_v3.html)／[Markdown 版](docs/design/FACTOR_MINIER_V3_DESIGN.md) |
 | 為什麼放棄上一代 | [ADR-0001](docs/decisions/0001-retire-factor-minier-v2.md)、[機制評估](docs/research/2026-10-11/factor_minier_mechanism_review.md) |
 | 數據在哪、品質如何 | [docs/DATA.md](docs/DATA.md)、[數據核對報告](docs/research/2026-10-11/data_audit_report.md) |
 | 對抗審查 | [docs/reviews/2026-10-11-adversarial/](docs/reviews/2026-10-11-adversarial/) |

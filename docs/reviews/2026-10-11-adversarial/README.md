@@ -29,6 +29,6 @@
 - `prompts/stage2_to_A.txt`、`prompts/stage2_to_B.txt`：第二階段實際送出的題目（含三個方案全文）。
 - `outputs/A_stage2_fable.md`、`outputs/B_stage2_opus.md`：第二階段交叉攻擊與修正版 A′、B′。
 - `prompts/stage3_judge.txt`：裁判題目（含 A、B、C、A′、B′ 全文，以及兩份初稿當補充 D、E；作者身份匿名）。
-- 之後會加上：`judge1_fable.md`、`judge2_opus.md`。
+- `outputs/judge1_fable.md`、`outputs/judge2_opus.md`：兩位獨立裁判的裁決（一致：不以改良版 Factor Minier 為核心，採 A′ × B′ × C 工程的合併路線）→ 整理為 [ADR-0003](../../decisions/0003-final-architecture.md)。
 
 本機清理（2026-10-11）：刪除了 `/home/test/Codex/adversarial_review_runs`（Claude Code 執行腳本、直接讀 Agent Hub API key 的 `api_run.py`、輸出副本）與 Claude Code 的測試紀錄資料夾；Fable、Opus 兩次 Claude Code 執行的對話紀錄保留在 `/root/.claude/projects/` 供使用者用 `/rc` 檢視。之後一律只用 Agent Hub（Claude API）。
