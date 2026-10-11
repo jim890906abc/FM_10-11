@@ -2,6 +2,8 @@
 
 目的：找出 FM v3 提案（方案 C，[設計](../../design/FACTOR_MINIER_V3_DESIGN.md)）的盲點，並找有沒有成功率更高的路線。結論會寫進 [ADR-0003](../../decisions/0003-final-architecture.md)。
 
+> 圖解總覽：[report.html](report.html)（下載後用瀏覽器開；內含所有文件的 GitHub 連結）
+
 ## 流程
 | 階段 | 內容 | 執行方式 |
 |---|---|---|

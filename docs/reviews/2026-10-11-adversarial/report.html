@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>對抗審查與最終決定｜Factor Minier v3</title>
+<style>
+  :root{--bg:#f7f8fb;--card:#fff;--ink:#1d2433;--muted:#5b6475;--line:#d9dee8;--blue:#2f6fde;--blue-bg:#eaf1ff;
+        --green:#1f9d6b;--green-bg:#e6f6ef;--orange:#d9822b;--orange-bg:#fff2e3;--red:#d64545;--red-bg:#fdecec;--purple:#7a4fd6;--purple-bg:#f1ebff;--gray-bg:#f1f3f7}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.7}
+  header{background:linear-gradient(120deg,#3a2a7a,#2f6fde);color:#fff;padding:34px 24px 26px}
+  header h1{margin:0 0 6px;font-size:28px} header p{margin:0;opacity:.92}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 22px;margin:22px 0}
+  nav.toc ol{margin:6px 0 0;padding-left:22px;columns:2;column-gap:40px} nav.toc a{color:var(--blue);text-decoration:none}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 26px;margin:20px 0}
+  h2{margin:0 0 12px;font-size:22px;border-left:5px solid var(--blue);padding-left:10px} h3{margin:16px 0 8px;font-size:17px}
+  table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:7px 10px;vertical-align:top;text-align:left} th{background:var(--gray-bg)}
+  .tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap}
+  .ok{background:var(--green-bg);color:var(--green)} .warn{background:var(--orange-bg);color:var(--orange)} .no{background:var(--red-bg);color:var(--red)} .info{background:var(--blue-bg);color:var(--blue)} .pur{background:var(--purple-bg);color:var(--purple)}
+  .callout{border-radius:10px;padding:12px 16px;margin:12px 0} .key{background:var(--blue-bg);border:1px solid #c7d8fb} .risk{background:var(--orange-bg);border:1px solid #f3d2ae} .good{background:var(--green-bg);border:1px solid #bfe6d4}
+  figure{margin:14px 0 6px} figure svg{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:10px}
+  figcaption{font-size:13.5px;color:var(--muted);margin-top:6px} code{background:var(--gray-bg);padding:1px 5px;border-radius:4px;font-size:13.5px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px} a{color:var(--blue)} .muted{color:var(--muted)}
+  footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
+  @media (max-width:760px){nav.toc ol{columns:1}.grid2{grid-template-columns:1fr}section{padding:16px}}
+  svg text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>跨模型對抗審查與最終決定</h1>
+  <p>為什麼新系統不以「改良版 Factor Minier」為核心，而改採「機制優先的研究工廠」</p>
+  <p style="margin-top:8px;font-size:13px;opacity:.85">2026-10-11　｜　全程在 Agent Hub（Claude API）執行　｜　文件連結開啟 GitHub（私有 repo，需登入）</p>
+</div></header>
+
+<div class="wrap">
+<nav class="toc"><strong>目錄</strong><ol>
+  <li><a href="#summary">一頁結論</a></li>
+  <li><a href="#flow">流程與參與者</a></li>
+  <li><a href="#plans">三份方案一覽</a></li>
+  <li><a href="#attack">交叉攻擊的重點</a></li>
+  <li><a href="#judges">兩位裁判的裁決</a></li>
+  <li><a href="#whynotfm">為什麼不選 Factor Minier 當核心</a></li>
+  <li><a href="#final">最終架構（各方案取了什麼）</a></li>
+  <li><a href="#user">使用者的決定</a></li>
+  <li><a href="#prob">成功機率</a></li>
+  <li><a href="#blind">附：Claude Code 初稿 vs 正式答案盲評</a></li>
+  <li><a href="#links">所有文件連結</a></li>
+</ol></nav>
+
+<!-- 1 -->
+<section id="summary">
+  <h2>1. 一頁結論</h2>
+  <div class="callout key">
+    <strong>裁決（兩位獨立裁判一致）：</strong>不採用改良版 Factor Minier（方案 C）當核心。新系統＝<strong>方案 A′ 的 edge 鏈</strong> × <strong>方案 B′ 的校準與治理</strong> × <strong>方案 C 的工程與記憶設計</strong> × <strong>初稿 D、E 的對照組</strong>。
+    LLM 因子工廠降為「輔助且受限」：寫機制卡、做工程、在已登記的家族內做有限變體，不再自由發想 K 棒型態。方案 C 的作者（主 session）接受裁決。
+  </div>
+  <table>
+    <tr><th style="width:24%">問題</th><th>答案</th></tr>
+    <tr><td>為什麼不選 FM？</td><td>瓶頸是乾淨樣本與檢定力，不是點子。試得越多，假贏家越多：真實 t=3 的 edge 被抓到的機率，試 24 次約 55%、360 次約 26%、11.5 萬次約 3%（<a href="#whynotfm">第 6 節</a>）。</td></tr>
+    <tr><td>edge 從哪來？</td><td>「誰被迫交易、何時、為什麼不在乎價格」的結構性流量與排程事件，每個家族要有劑量變數與可證偽的預測。</td></tr>
+    <tr><td>agent 怎麼用？</td><td>短、單一任務、依角色過濾的無狀態 session＋結構化外部記憶＋固定守門程式（不是 LLM）。一次性 session 和長記憶聊天室都不用。</td></tr>
+    <tr><td>怎麼避免自欺？</td><td>先校準回測引擎（K0）、兩種虛無基準、試驗帳本、Romano–Wolf＋線上 FDR＋DSR、分層封存（V 每家族一次、H 一次、F 每月新數據）。</td></tr>
+    <tr><td>使用者的標準</td><td>每支策略勝率 ≥ 65%、淨 EV > 0（目標 ≥ 0.2R）、每筆風險 $500、只做微型、16:00 ET 前平倉；不設預算上限與事先的放棄條件（<a href="#user">第 8 節</a>）。</td></tr>
+  </table>
+</section>
+
+<!-- 2 -->
+<section id="flow">
+  <h2>2. 流程與參與者</h2>
+  <figure>
+    <svg viewBox="0 0 1000 330" role="img" aria-label="對抗審查流程">
+      <defs><marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#5b6475"/></marker></defs>
+      <g font-size="13" text-anchor="middle">
+        <text x="120" y="24" font-weight="700" fill="#5b6475">第一階段：盲測</text>
+        <text x="420" y="24" font-weight="700" fill="#5b6475">第二階段：交叉攻擊</text>
+        <text x="690" y="24" font-weight="700" fill="#5b6475">第三階段：裁決</text>
+        <text x="895" y="24" font-weight="700" fill="#5b6475">定案</text>
+        <rect x="20" y="40" width="200" height="58" rx="10" fill="#eaf1ff" stroke="#2f6fde"/><text x="120" y="64" font-weight="700">研究者 A（Fable 5.1）</text><text x="120" y="84" font-size="12">方案 A：收盤流＋gamma</text>
+        <rect x="20" y="122" width="200" height="58" rx="10" fill="#f1ebff" stroke="#7a4fd6"/><text x="120" y="146" font-weight="700">研究者 B（Opus 5.5）</text><text x="120" y="166" font-size="12">方案 B：機制家族＋校準</text>
+        <rect x="20" y="204" width="200" height="58" rx="10" fill="#fff2e3" stroke="#d9822b"/><text x="120" y="228" font-weight="700">主 session（Opus 5.5）</text><text x="120" y="248" font-size="12">方案 C：改良版 FM</text>
+        <rect x="320" y="60" width="200" height="58" rx="10" fill="#eaf1ff" stroke="#2f6fde"/><text x="420" y="84" font-weight="700">A′（新對話）</text><text x="420" y="104" font-size="12">攻擊 B、C → 修正 A</text>
+        <rect x="320" y="160" width="200" height="58" rx="10" fill="#f1ebff" stroke="#7a4fd6"/><text x="420" y="184" font-weight="700">B′（新對話）</text><text x="420" y="204" font-size="12">攻擊 A、C → 修正 B</text>
+        <rect x="600" y="60" width="180" height="58" rx="10" fill="#e6f6ef" stroke="#1f9d6b"/><text x="690" y="84" font-weight="700">裁判 1（Fable 5.1）</text><text x="690" y="104" font-size="12">匿名讀全部材料</text>
+        <rect x="600" y="160" width="180" height="58" rx="10" fill="#e6f6ef" stroke="#1f9d6b"/><text x="690" y="184" font-weight="700">裁判 2（Opus 5.5）</text><text x="690" y="204" font-size="12">匿名讀全部材料</text>
+        <rect x="830" y="100" width="150" height="80" rx="10" fill="#fdecec" stroke="#d64545"/><text x="905" y="128" font-weight="700">ADR-0003</text><text x="905" y="148" font-size="12">兩位裁決一致</text><text x="905" y="166" font-size="12">＋使用者 7 項決定</text>
+      </g>
+      <g stroke="#5b6475" stroke-width="1.6" fill="none">
+        <path d="M220 69 L318 85" marker-end="url(#ar)"/><path d="M220 151 L318 95" marker-end="url(#ar)"/><path d="M220 233 L318 105" marker-end="url(#ar)"/>
+        <path d="M220 69 L318 180" marker-end="url(#ar)"/><path d="M220 151 L318 190" marker-end="url(#ar)"/><path d="M220 233 L318 200" marker-end="url(#ar)"/>
+        <path d="M520 89 L598 89" marker-end="url(#ar)"/><path d="M520 189 L598 189" marker-end="url(#ar)"/><path d="M520 100 L598 180" marker-end="url(#ar)"/><path d="M520 180 L598 100" marker-end="url(#ar)"/>
+        <path d="M780 89 L828 125" marker-end="url(#ar)"/><path d="M780 189 L828 155" marker-end="url(#ar)"/>
+      </g>
+      <path d="M220 233 C 420 300, 560 300, 598 200" stroke="#d9822b" stroke-dasharray="6 4" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+      <text x="420" y="300" font-size="12" fill="#d9822b" text-anchor="middle">方案 C 沒有修正版，直接進入裁決（裁判被要求只判 C 的設計本身）</text>
+      <text x="500" y="322" font-size="12" fill="#5b6475" text-anchor="middle">另有兩份 Claude Code 初稿 D（Opus）、E（Fable）當補充觀點交給裁判；作者身份全程匿名</text>
+    </svg>
+    <figcaption>圖 1｜三階段流程。第一階段互相看不到；第二階段在全新對話中攻擊另外兩個方案；第三階段兩位裁判獨立裁決。</figcaption>
+  </figure>
+  <table>
+    <tr><th>角色</th><th>模型（effort）</th><th>Agent Hub 對話</th><th>產出</th></tr>
+    <tr><td>研究者 A</td><td>Fable 5.1（max）</td><td><code>s_7357d7b64167</code></td><td><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/A_stage1_fable.md" target="_blank">方案 A</a></td></tr>
+    <tr><td>研究者 B</td><td>Opus 5.5（max）</td><td><code>s_ae178d44f376</code></td><td><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/B_stage1_opus.md" target="_blank">方案 B</a></td></tr>
+    <tr><td>方案 C 作者</td><td>Opus 5.5（xhigh，主 session）</td><td>本 repo 綁定的對話</td><td><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/design/FACTOR_MINIER_V3_DESIGN.md" target="_blank">方案 C</a>（<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/design/fm_v3.html" target="_blank">圖解原稿</a>）</td></tr>
+    <tr><td>A 第二階段</td><td>Fable 5.1（max）</td><td><code>s_42d3a1e8675c</code></td><td><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/A_stage2_fable.md" target="_blank">交叉攻擊＋A′</a></td></tr>
+    <tr><td>B 第二階段</td><td>Opus 5.5（max）</td><td><code>s_21d7b8ffc775</code></td><td><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/B_stage2_opus.md" target="_blank">交叉攻擊＋B′</a></td></tr>
+    <tr><td>裁判 1</td><td>Fable 5.1（max）</td><td><code>s_65b9733e391b</code></td><td><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/judge1_fable.md" target="_blank">裁決書</a></td></tr>
+    <tr><td>裁判 2</td><td>Opus 5.5（max）</td><td><code>s_9fbccfba7977</code></td><td><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/judge2_opus.md" target="_blank">裁決書</a></td></tr>
+  </table>
+</section>
+
+<!-- 3 -->
+<section id="plans">
+  <h2>3. 三份方案一覽（第一階段）</h2>
+  <table>
+    <tr><th style="width:12%">方案</th><th>核心</th><th>edge 來源</th><th>AI 的用法</th><th>作者自估成功率</th></tr>
+    <tr><td><span class="tag info">A</span><br>Fable</td><td>機制優先：收盤前動能（槓桿 ETF 再平衡、造市商 gamma）為主軸，加 gamma regime、結算與事件</td><td>已發表的日內效應（Baltussen 等：NQ 係數 6.36、t 7.97）與避險流量</td><td>登記簿保存狀態、agent 無狀態；兩套獨立實作</td><td>修正目標 30～35%；字面目標 10～15%</td></tr>
+    <tr><td><span class="tag pur">B</span><br>Opus</td><td>機制家族＋先校準工具（K0）＋三層封存＋1 口實盤 SPRT</td><td>被迫交易的流量、排程事件、文獻發表後重現</td><td>AI 做勞動與對抗審查；裁判由固定程式擔任</td><td>≥ 1 支撐過 6 個月 30～35%；完整目標 10～12%</td></tr>
+    <tr><td><span class="tag warn">C</span><br>主 session</td><td>改良版 Factor Minier：機制家族＋多合約廣度＋元標籤＋嚴格驗證，用演化搜尋（MAP-Elites、UCB）放大</td><td>均值回歸、拍賣理論、失敗突破、價差回歸</td><td>無狀態角色＋外部資料庫＋編排器 24/7 運轉；每週 500～2,000 個候選</td><td>沒有給數字</td></tr>
+  </table>
+  <p class="muted">補充：初稿 D（Opus）、E（Fable）是更早在 Claude Code 跑的版本（沒有網路查證），提供了 F 層數據、Brier 校準、正負對照組、50 條通用規則指紋庫等點子。</p>
+</section>
+
+<!-- 4 -->
+<section id="attack">
+  <h2>4. 交叉攻擊的重點（第二階段）</h2>
+  <div class="grid2">
+    <div>
+      <h3>A′ 的攻擊與修正</h3>
+      <ul>
+        <li><strong>對 B</strong>：「每家族 ≥ 2,500 筆」與自家候選每年 50～250 筆不相容；第一批就在第 10～12 天把 V／H1／H2 用光；虛無基準要「狀態條件化」。</li>
+        <li><strong>對 C</strong>：每週 2,000 候選＝與舊 FM 同量級；合約 holdout 在股指間不是獨立證據；元標籤要先打敗簡單的波動濾網。</li>
+        <li><strong>自我修正</strong>：已發表錨點的存活基準率約 1/3，所以只交易有「劑量」的條件版本；第一次判決從第 7 天改到第 14 天；加入植入 bug 測試、經驗貝氏收縮。</li>
+      </ul>
+    </div>
+    <div>
+      <h3>B′ 的攻擊與修正</h3>
+      <ul>
+        <li><strong>對 A</strong>：新證據顯示收盤前動能在 0DTE 時代無條件斜率 t=0.6；gamma 代理分不出 regime；holdout「≥ dev 50%」對衰退一半的真 edge 是擲銅板。</li>
+        <li><strong>對 C</strong>：天然高勝率是出場幾何不是 edge；元標籤要 AUC ≈ 0.65 才能 60%→70%；演化搜尋在有噪音的評分下等於把過擬合自動化；Thresholdout 預算幾天就耗盡。</li>
+        <li><strong>自我修正</strong>：錨點優先、分階段花錢、重新設計封存（一致性門檻、不用 Thresholdout）、端到端校準、角色從 9 個減到 5 個。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout risk"><strong>兩位攻擊者都把方案 C 的核心（大規模搜尋）列為最致命的弱點。</strong>C 的作者沒有參加這一輪，所以 C 沒有修正版；裁判被要求只看 C 的設計本身。</div>
+</section>
+
+<!-- 5 -->
+<section id="judges">
+  <h2>5. 兩位裁判的裁決（第三階段）</h2>
+  <table>
+    <tr><th style="width:14%"></th><th>裁判 1（Fable 5.1）</th><th>裁判 2（Opus 5.5）</th></tr>
+    <tr><td>一句話裁決</td><td>不採用改良版 FM 當核心；A′ edge 鏈 × B′ 治理與封存 × C 工程；LLM 因子工廠「輔助且受限」</td><td>同左；另外把舊 FM 改裝成「虛無對手」攻擊驗證層</td></tr>
+    <tr><td>A／A′ 最強</td><td>效應量→筆數的算術鏈最完整；「劑量條件化」是全場最重要的升級</td><td>算術鏈最誠實；先花 $0 殺掉最強錨點</td></tr>
+    <tr><td>B／B′ 最強</td><td>K0 校準閘最便宜也最重要；Δp 語言與區間日比例模擬；封存重設計最誠實</td><td>度量語言最乾淨；先校準再研究；一致性型封存門檻</td></tr>
+    <tr><td>C 最強</td><td>診斷正確（FM 是搜尋引擎不是 edge）；記憶設計；工程最成熟</td><td>session 架構最清楚；工程極簡；組合層與 KPI</td></tr>
+    <tr><td>C 最致命</td><td>吞吐量自相矛盾（每年 2.6～10 萬次試驗）；沒有數字、無法驗收；核心家族的入選理由是幾何不是 edge</td><td>同左三點；「每週 2～5 支過 G3」只可能是關卡漏水</td></tr>
+  </table>
+  <h3>真正的分歧與裁決（摘要）</h3>
+  <table>
+    <tr><th>分歧</th><th>裁決</th></tr>
+    <tr><td>搜尋規模（C 每週 2,000 vs A′／B′ 小預算）</td><td><span class="tag ok">A′／B′</span> 每家族 ≤ 24 變體、每批 ≤ 15 家族、每週 ≤ 200 次</td></tr>
+    <tr><td>收盤前動能還活著嗎</td><td><span class="tag warn">降級</span> 無條件版只當引擎校準；只交易劑量條件化或逐筆推算 gamma 的版本</td></tr>
+    <tr><td>Holdout 設計</td><td><span class="tag ok">B′</span> V 每家族一次、H 一次、F 每月新數據；一致性門檻；不用 Thresholdout</td></tr>
+    <tr><td>元標籤</td><td><span class="tag warn">選配</span> 只用在已通過的家族；必須打敗波動濾網 1.5pp，且不能把隨機進場拉到 65%</td></tr>
+    <tr><td>合約 holdout 是否獨立證據</td><td><span class="tag no">否</span> 股指之間相關 0.8～0.9，只當 bug 捕捉器</td></tr>
+    <tr><td>歷史長度</td><td><span class="tag ok">2010 起全尺寸</span>，強制分段報告；穩定性用波動單位的毛 Δp（成本相對波動在歷史上會漂移）</td></tr>
+    <tr><td>0DTE 期權路線</td><td>裁判 1：由使用者決定；裁判 2：暫不做 → <span class="tag no">使用者：不做</span></td></tr>
+    <tr><td>跨家族多重檢定</td><td>裁判 1：BH-FDR＋Holm；裁判 2：線上 FDR（LORD）→ ADR 採 LORD</td></tr>
+  </table>
+</section>
+
+<!-- 6 -->
+<section id="whynotfm">
+  <h2>6. 為什麼不選 Factor Minier 當核心</h2>
+  <figure>
+    <svg viewBox="0 0 1000 300" role="img" aria-label="試驗次數與偵測機率">
+      <text x="30" y="28" font-size="14" font-weight="700">真實 t=3 的 edge 被偵測到的機率（Bonferroni 近似，裁判 2 計算）</text>
+      <g font-size="13">
+        <text x="30" y="85">試 24 次（每家族上限）</text><rect x="260" y="64" width="385" height="32" rx="5" fill="#1f9d6b"/><text x="655" y="86" font-weight="700">約 55%</text>
+        <text x="30" y="145">試 360 次（每批上限）</text><rect x="260" y="124" width="182" height="32" rx="5" fill="#d9822b"/><text x="452" y="146" font-weight="700">約 26%</text>
+        <text x="30" y="205">試 11.5 萬次（舊 FM）</text><rect x="260" y="184" width="21" height="32" rx="5" fill="#d64545"/><text x="291" y="206" font-weight="700">約 3%</text>
+      </g>
+      <line x1="260" y1="56" x2="260" y2="226" stroke="#5b6475"/>
+      <text x="30" y="262" font-size="12.5" fill="#5b6475">搜尋次數放大的是雜訊極值（約 √(2 ln N)），不是獨立機制的數量；有經濟理由的日內機制一年大約只找得到 3～6 個。</text>
+      <text x="30" y="284" font-size="12.5" fill="#5b6475">方案 C 每週 500～2,000 個候選＝每年 2.6～10 萬次試驗，雜訊最大 z 約 4.1～4.4，單筆 Sharpe 0.05～0.1 的真 edge 結構上過不了 C 自己的關卡。</text>
+    </svg>
+    <figcaption>圖 2｜試得越多，真 edge 越難從假贏家裡被分辨出來。這是方案 C（大規模搜尋）被否決的核心理由。</figcaption>
+  </figure>
+  <div class="grid2">
+    <div class="callout risk"><strong>方案 C 被否決的部分</strong><ul style="margin:6px 0 0">
+      <li>每週 500～2,000 個候選的大規模演化搜尋（MAP-Elites 當加速器、UCB 依通過率分配算力）</li>
+      <li>元標籤當「拉高勝率」的主力</li>
+      <li>股指之間的合約 holdout 當獨立證據</li>
+      <li>以「勝率結構天生符合」選家族（那是幾何，不是 edge）</li>
+      <li>Thresholdout 加每季封存發佈</li></ul></div>
+    <div class="callout good"><strong>方案 C 被保留的部分</strong><ul style="margin:6px 0 0">
+      <li>無狀態 session＋外部結構化記憶＋編排器（三方一致）</li>
+      <li>agent 只看粗化的 discovery 指標，封存永不可見</li>
+      <li>型別化特徵 DSL、訊號指紋去重、截斷測試</li>
+      <li>單一 repo、工程極簡</li>
+      <li>KPI：前測 EV ÷ 回測 EV；組合層 router、冠軍／挑戰者</li></ul></div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section id="final">
+  <h2>7. 最終架構：各方案取了什麼</h2>
+  <figure>
+    <svg viewBox="0 0 1000 250" role="img" aria-label="最終架構的組成">
+      <g font-size="13">
+        <rect x="20" y="20" width="230" height="160" rx="10" fill="#eaf1ff" stroke="#2f6fde"/><text x="135" y="44" text-anchor="middle" font-weight="700">A′：edge 鏈</text>
+        <text x="34" y="70">• 機制優先、按家族匯集</text><text x="34" y="92">• 劑量條件化（必要）</text><text x="34" y="114">• 狀態條件化虛無基準</text><text x="34" y="136">• 植入 bug、經驗貝氏收縮</text><text x="34" y="158">• 錨點用 $0 先測</text>
+        <rect x="265" y="20" width="230" height="160" rx="10" fill="#f1ebff" stroke="#7a4fd6"/><text x="380" y="44" text-anchor="middle" font-weight="700">B′：校準與治理</text>
+        <text x="279" y="70">• K0 引擎校準閘</text><text x="279" y="92">• 分層封存、一致性門檻</text><text x="279" y="114">• 固定程式守門</text><text x="279" y="136">• 2010 起全尺寸歷史</text><text x="279" y="158">• 5 個 agent 角色</text>
+        <rect x="510" y="20" width="230" height="160" rx="10" fill="#fff2e3" stroke="#d9822b"/><text x="625" y="44" text-anchor="middle" font-weight="700">C：工程與記憶</text>
+        <text x="524" y="70">• 無狀態 session＋外部記憶</text><text x="524" y="92">• 型別化 DSL、指紋去重</text><text x="524" y="114">• 截斷測試</text><text x="524" y="136">• 單一 repo、極簡</text><text x="524" y="158">• 前測／回測 EV 比</text>
+        <rect x="755" y="20" width="225" height="160" rx="10" fill="#e6f6ef" stroke="#1f9d6b"/><text x="867" y="44" text-anchor="middle" font-weight="700">D、E：對照組</text>
+        <text x="769" y="70">• F 層（模型截止日後數據）</text><text x="769" y="92">• Brier 校準計分</text><text x="769" y="114">• 正負對照、FOMC 負對照</text><text x="769" y="136">• 50 條通用規則指紋庫</text><text x="769" y="158">• 歷史成本漂移修正</text>
+        <rect x="20" y="198" width="960" height="40" rx="10" fill="#fdecec" stroke="#d64545"/><text x="500" y="223" text-anchor="middle" font-weight="700">ADR-0003：機制優先的研究工廠（FM v3）＋使用者的標準（勝率 ≥ 65%、淨 EV 目標 ≥ 0.2R、$500／筆、微型、16:00 ET 前平倉）</text>
+      </g>
+    </svg>
+    <figcaption>圖 3｜最終架構由四個來源組成；詳細規格見 <a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/decisions/0003-final-architecture.md" target="_blank">ADR-0003</a> 與 <a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/ROADMAP.md" target="_blank">ROADMAP v1</a>。</figcaption>
+  </figure>
+</section>
+
+<!-- 8 -->
+<section id="user">
+  <h2>8. 使用者的決定（覆蓋審查建議之處以使用者為準）</h2>
+  <table>
+    <tr><th style="width:22%">項目</th><th>審查建議</th><th>使用者決定</th></tr>
+    <tr><td>勝率</td><td>改為回報指標；組合 ≥ 60%</td><td><span class="tag info">每支策略 ≥ 65%（硬門檻）</span></td></tr>
+    <tr><td>單筆期望值</td><td>淨 EV ≥ 1.5 倍成本</td><td><span class="tag info">淨 EV > 0，目標 ≥ 0.2R，越高越好</span></td></tr>
+    <tr><td>平倉時間</td><td>16:00 或 17:00 ET 待定</td><td><span class="tag info">美股收盤 16:00 ET 前</span>（夜盤可交易，當天 16:00 前平倉）</td></tr>
+    <tr><td>0DTE 期權</td><td>裁判意見分歧</td><td><span class="tag no">不做</span></td></tr>
+    <tr><td>MCL</td><td>只做 ≥ 60 分鐘或事件窗口</td><td>交給主 session：照此規則，且須符合同樣標準</td></tr>
+    <tr><td>合約與部位</td><td>成功後考慮全尺寸</td><td><span class="tag info">只做微型；每筆風險 $500</span></td></tr>
+    <tr><td>預算</td><td>第一個月 ≤ $2,500</td><td><span class="tag ok">不設上限</span>，績效達標下交易越多越好</td></tr>
+    <tr><td>放棄條件</td><td>事先簽署、不得推翻</td><td><span class="tag ok">不設</span>：先以使用者的標準研究，回測＋前測一段時間都通過再說</td></tr>
+  </table>
+  <div class="callout risk"><strong>提醒：</strong>勝率 65% 時要達到淨 EV 0.2R，停利／停損比約需 ≥ 0.92（成本 0.05R 時），等於比隨機進場高約 13pp 的超額勝率，是文獻級日內效應（2～5pp）的好幾倍。研究重點因此放在回歸型結構＋regime 濾網；漂移型硬拉到 65% 多半過不了。</div>
+</section>
+
+<!-- 9 -->
+<section id="prob">
+  <h2>9. 成功機率</h2>
+  <figure>
+    <svg viewBox="0 0 1000 300" role="img" aria-label="成功機率比較">
+      <text x="30" y="26" font-size="14" font-weight="700">「至少 1 支（家族）撐過 6 個月實盤」的機率估計</text>
+      <g stroke="#eef1f6"><line x1="300" y1="40" x2="300" y2="250"/><line x1="420" y1="40" x2="420" y2="250"/><line x1="540" y1="40" x2="540" y2="250"/><line x1="660" y1="40" x2="660" y2="250"/><line x1="780" y1="40" x2="780" y2="250"/><line x1="900" y1="40" x2="900" y2="250"/></g>
+      <g font-size="12" fill="#5b6475" text-anchor="middle"><text x="300" y="268">0%</text><text x="420" y="268">10%</text><text x="540" y="268">20%</text><text x="660" y="268">30%</text><text x="780" y="268">40%</text><text x="900" y="268">50%</text></g>
+      <g font-size="13">
+        <text x="30" y="64">A 自報（修正目標）</text><rect x="660" y="50" width="60" height="20" rx="4" fill="#2f6fde" opacity=".55"/><text x="728" y="65" font-size="12">30～35%</text>
+        <text x="30" y="96">A 被 B′ 重估</text><rect x="516" y="82" width="48" height="20" rx="4" fill="#2f6fde"/><text x="572" y="97" font-size="12">18～22%</text>
+        <text x="30" y="128">B 自報</text><rect x="660" y="114" width="60" height="20" rx="4" fill="#7a4fd6" opacity=".55"/><text x="728" y="129" font-size="12">30～35%</text>
+        <text x="30" y="160">B′ 修正後（只做期貨）</text><rect x="624" y="146" width="60" height="20" rx="4" fill="#7a4fd6"/><text x="692" y="161" font-size="12">27～32%</text>
+        <text x="30" y="192">C 被 B′ 估計</text><rect x="396" y="178" width="48" height="20" rx="4" fill="#d9822b"/><text x="452" y="193" font-size="12">8～12%</text>
+        <text x="30" y="224">裁判 1／裁判 2（最終方案）</text><rect x="540" y="210" width="60" height="20" rx="4" fill="#1f9d6b"/><rect x="480" y="236" width="180" height="8" rx="4" fill="#1f9d6b" opacity=".35"/><text x="608" y="225" font-size="12">20～25%／約 22%（15～30%）</text>
+      </g>
+    </svg>
+    <figcaption>圖 4｜裁判的估計低於作者自報，原因：三個文獻錨點的發表後衰退已查證、期權加分證據可能已反轉、串聯關卡會降低檢定力、散戶成本下只有股指／黃金／原油三個低相關的桶。</figcaption>
+  </figure>
+  <table>
+    <tr><th>事件</th><th>裁判 1</th><th>裁判 2</th></tr>
+    <tr><td>字面完整目標（每支 ≥ 65%、每支可統計證明、≥ 300 筆、持續盈利）</td><td>≤ 5%</td><td>約 5%</td></tr>
+    <tr><td>修正後目標（家族層級證明等）</td><td>12～18%</td><td>約 12%</td></tr>
+    <tr><td>3 個月內得到可信的「走不通」結論</td><td>45～55%</td><td>—</td></tr>
+  </table>
+  <p>最大的不確定性：2022 年後（0DTE、近 24 小時交易、AI 交易）扣掉散戶成本，還有沒有 ≥ 2pp 超額勝率的日內 edge。第 1～4 週的檢查點會先給出答案。</p>
+</section>
+
+<!-- 10 -->
+<section id="blind">
+  <h2>10. 附：Claude Code 初稿 vs Agent Hub 正式答案（盲評）</h2>
+  <table>
+    <tr><th>模型</th><th>Claude Code 初稿（沒有網路）</th><th>Agent Hub 正式答案（有網路）</th><th>勝者</th></tr>
+    <tr><td>Opus 5.5</td><td><strong>8.8</strong></td><td>8.3</td><td>Claude Code 初稿</td></tr>
+    <tr><td>Fable 5.1</td><td>7.7</td><td><strong>8.0</strong></td><td>Agent Hub 小勝</td></tr>
+  </table>
+  <p>兩份初稿依使用者指示保留，並以「初稿 D、E」交給裁判當補充觀點。之後一律只用 Claude API。詳見 <a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/blind_quality_comparison.md" target="_blank">盲評報告</a>。</p>
+</section>
+
+<!-- 11 -->
+<section id="links">
+  <h2>11. 所有文件連結</h2>
+  <h3>決策</h3>
+  <ul>
+    <li><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/decisions/0003-final-architecture.md" target="_blank">ADR-0003：最終架構（Accepted）</a>　｜　<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/ROADMAP.md" target="_blank">ROADMAP v1</a>　｜　<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/STATUS.md" target="_blank">STATUS</a>　｜　<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/GOAL.md" target="_blank">GOAL</a></li>
+    <li><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/decisions/0001-retire-factor-minier-v2.md" target="_blank">ADR-0001：退役 Factor Minier v2</a>　｜　<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/decisions/0002-data-source-and-storage.md" target="_blank">ADR-0002：數據來源與價格尺度</a></li>
+  </ul>
+  <h3>對抗審查原文</h3>
+  <ul>
+    <li>第一階段：<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/A_stage1_fable.md" target="_blank">方案 A</a>、<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/B_stage1_opus.md" target="_blank">方案 B</a>、<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/design/FACTOR_MINIER_V3_DESIGN.md" target="_blank">方案 C</a></li>
+    <li>第二階段：<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/A_stage2_fable.md" target="_blank">A 的交叉攻擊與 A′</a>、<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/B_stage2_opus.md" target="_blank">B 的交叉攻擊與 B′</a></li>
+    <li>第三階段：<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/judge1_fable.md" target="_blank">裁判 1</a>、<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/judge2_opus.md" target="_blank">裁判 2</a></li>
+    <li>補充初稿：<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/prelim_opus_claude-code_no-web.md" target="_blank">D（Opus）</a>、<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/outputs/prelim_fable_claude-code_no-web.md" target="_blank">E（Fable）</a></li>
+    <li>送出的題目：<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/prompts/stage1_blind_prompt.md" target="_blank">第一階段</a>、<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/prompts/stage2_to_A.txt" target="_blank">第二階段（給 A）</a>、<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/prompts/stage2_to_B.txt" target="_blank">第二階段（給 B）</a>、<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/prompts/stage3_judge.txt" target="_blank">裁判題目</a></li>
+    <li><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/reviews/2026-10-11-adversarial/README.md" target="_blank">審查紀錄說明</a></li>
+  </ul>
+  <h3>背景研究</h3>
+  <ul>
+    <li><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/research/2026-10-11/factor_minier_mechanism_review.md" target="_blank">Factor Minier v2 機制評估</a>　｜　<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/research/2026-10-11/MNQ_strategies_review.md" target="_blank">MNQ 前測策略審核</a>　｜　<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/research/2026-10-11/MCL_strategies_review.md" target="_blank">MCL 前測策略審核</a></li>
+    <li><a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/research/2026-10-11/new_goal_feasibility_research.md" target="_blank">新目標可行性研究</a>　｜　<a href="https://github.com/jim890906abc/FM_10-11/blob/claude/20261011-805d/docs/research/2026-10-11/data_audit_report.md" target="_blank">數據核對報告</a></li>
+  </ul>
+</section>
+</div>
+<footer>FM_10-11｜對抗審查與最終決定｜2026-10-11</footer>
+</body>
+</html>

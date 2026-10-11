@@ -7,7 +7,7 @@
 |---|---|---|
 | [0001](0001-retire-factor-minier-v2.md) | 退役 Factor Minier v2 | Accepted（2026-10-11） |
 | [0002](0002-data-source-and-storage.md) | 數據來源、存放與價格尺度 | Accepted（2026-10-11） |
-| [0003](0003-final-architecture.md) | 最終架構：機制優先的研究工廠（FM v3） | Proposed，等使用者回覆 7 項決定 |
+| [0003](0003-final-architecture.md) | 最終架構：機制優先的研究工廠（FM v3） | Accepted（2026-10-11） |
 
 ## 模板
 ```markdown
