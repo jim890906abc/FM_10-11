@@ -49,6 +49,7 @@
 - 2026-10-11：新目標可行性研究 → [報告](research/2026-10-11/new_goal_feasibility_research.md)
 - 2026-10-11：FM v3 設計提案 → [HTML](design/fm_v3.html)、[Markdown](design/FACTOR_MINIER_V3_DESIGN.md)（核心已被對抗審查否決，改為歷史提案）
 - 2026-10-11：跨模型對抗審查（盲測 → 交叉攻擊 → 雙裁判）→ [紀錄](reviews/2026-10-11-adversarial/README.md)、[圖解報告](reviews/2026-10-11-adversarial/report.html)、[ADR-0003](decisions/0003-final-architecture.md)（Accepted）
+- 2026-10-11：建立私有 repo [`jim890906abc/lester`](https://github.com/jim890906abc/lester)，專做使用者的多標的 1H 頸線突破（原 T-116；停損＝平台另一側、停利 1.5R、留倉），規格與交接同步保存在 `handoff/lester/`
 - 2026-10-11：先導測試（25 個試驗，DEV 區）→ 沒有生命跡象 → [報告](../reports/pilot_20261011/REPORT.md)
 - 2026-10-11：開發骨架與規格：`src/fm3`（共享契約 `schemas.py`）、`config/`、CI、SPEC、COLLABORATION、13 個任務檔
 - 2026-10-11：本機清理 Factor Minier v2（約 22.7 GB），只保留前測策略與其紀錄 → [清單](../archive/2026-10-11-session-01/fm_cleanup/)
