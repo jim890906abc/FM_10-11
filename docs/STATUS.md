@@ -18,8 +18,8 @@
 | 階段 | 狀態 |
 |---|---|
 | 1 盲測：研究者 A（Fable 5.1 max，`s_7357d7b64167`）、研究者 B（Opus 5.5 max，`s_ae178d44f376`） | ✅ 完成 → `outputs/A_stage1_fable.md`、`outputs/B_stage1_opus.md` |
-| 2 交叉攻擊：新對話 A2（`s_42d3a1e8675c`）、B2（`s_21d7b8ffc775`） | 進行中（2026-10-11 16:36 開始） |
-| 3 獨立裁決 | 待辦 |
+| 2 交叉攻擊：新對話 A2（`s_42d3a1e8675c`）、B2（`s_21d7b8ffc775`） | ✅ 完成 → `outputs/A_stage2_fable.md`、`outputs/B_stage2_opus.md` |
+| 3 獨立裁決：兩位裁判（Fable 5.1 max、Opus 5.5 max，全新對話） | 進行中 |
 
 ## 任務清單
 | ID | 任務 | 前置 | 負責 | 狀態 |
