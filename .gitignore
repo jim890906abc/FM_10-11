@@ -1,0 +1,32 @@
+# Data never goes into git — fetch it with scripts/fetch_data.py
+data/
+*.dbn
+*.dbn.zst
+*.zip
+*.parquet
+*.part
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+api_key
+secrets/
+credentials*.json
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
