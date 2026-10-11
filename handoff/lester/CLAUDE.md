@@ -6,7 +6,7 @@
 多標的 **1H 頸線突破**（使用者的留倉策略）：程式掃大量標的找候選 → LLM 判讀曖昧的型態品質 → 用使用者的盲標校準 → 在保留組上看績效。
 
 ## 開工流程
-1. 讀本檔 → [docs/HANDOFF.md](docs/HANDOFF.md)（背景、決定、交付物、里程碑）→ [docs/SPEC.md](docs/SPEC.md)（規則與定義）→ [docs/STATUS.md](docs/STATUS.md)（進度）。
+1. 讀本檔 → [docs/HANDOFF.md](docs/HANDOFF.md)（背景、決定、交付物、里程碑）→ [docs/SPEC.md](docs/SPEC.md)（規則與定義）→ [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)（成百上千個標的的 1H 數據來源）→ [docs/STATUS.md](docs/STATUS.md)（進度）。
 2. 從 STATUS 的「下一步」開始做；每個里程碑做完都請使用者看過再往下。
 3. 不清楚的規則不要猜：寫進 STATUS「待決事項」，問使用者。
 4. 結束前更新 STATUS，commit 並 push。

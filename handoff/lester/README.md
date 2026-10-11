@@ -6,4 +6,5 @@
 
 - 背景與交付物：[docs/HANDOFF.md](docs/HANDOFF.md)
 - 規則與定義：[docs/SPEC.md](docs/SPEC.md)
+- 數據來源與標的清單：[docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)
 - 進度：[docs/STATUS.md](docs/STATUS.md)
