@@ -22,7 +22,7 @@
 
 ## 檔案
 - `prompts/`：第一階段盲測題目、第二階段反方題目。
-- `outputs/prelim_*_claude-code_no-web.md`：**初稿**。第一次嘗試是在本機用 Claude Code 命令列跑的（不符合 Agent Hub 規則：使用者看不到、計費到另一個帳號，而且網路工具被權限擋掉）。內容是兩個模型的獨立推理，保留作為額外參考樣本，但不是正式結果。
+- `outputs/prelim_*_claude-code_no-web.md`：**初稿**。第一次嘗試是在本機用 Claude Code 命令列跑的（不符合 Agent Hub 規則：使用者看不到、計費到另一個帳號，而且網路工具被權限擋掉）。內容是兩個模型的獨立推理，保留作為額外參考樣本。盲評結果：Opus 初稿優於 Agent Hub 正式答案，Fable 初稿略遜但有獨有內容 → [blind_quality_comparison.md](blind_quality_comparison.md)。
 - `outputs/A_stage1_fable.md`、`outputs/B_stage1_opus.md`：第一階段正式答案（從 Agent Hub 對話紀錄逐段串接原文，只取可見回覆）。
 - `prompts/stage2_to_A.txt`、`prompts/stage2_to_B.txt`：第二階段實際送出的題目（含三個方案全文）。
 - 之後會加上：`A_stage2_fable.md`、`B_stage2_opus.md`、`judge.md`。
