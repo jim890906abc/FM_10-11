@@ -1,0 +1,38 @@
+{
+  "archives": [
+    {
+      "archive": "MNQ-factor-minier-data-20260805.zip",
+      "archive_sha256": "87f1da42bc91d88e7d7f2708518049b227ae81a41af7045084a7cc382902ab1a",
+      "archive_size": 108876793,
+      "source_bytes": 374609969,
+      "source_file_count": 112,
+      "symbol": "MNQ"
+    },
+    {
+      "archive": "MGC-factor-minier-data-20260805.zip",
+      "archive_sha256": "383bef2d54ecca95fdfb36637939584f053d782c7d1e929f924daabd353e881f",
+      "archive_size": 101812356,
+      "source_bytes": 431855220,
+      "source_file_count": 34,
+      "symbol": "MGC"
+    },
+    {
+      "archive": "MCL-factor-minier-data-20260805.zip",
+      "archive_sha256": "8678e6f3817766b72ebfa2acbe73ea59099034d14c28c27ac3267536bbe66029",
+      "archive_size": 66532688,
+      "source_bytes": 219831825,
+      "source_file_count": 30,
+      "symbol": "MCL"
+    },
+    {
+      "archive": "MYM-factor-minier-data-20260805.zip",
+      "archive_sha256": "c722dc415ca5bf85f28534148eb3b735f0b654b002a1cc2cf7fc9a5bdaa109cd",
+      "archive_size": 79932821,
+      "source_bytes": 329649998,
+      "source_file_count": 31,
+      "symbol": "MYM"
+    }
+  ],
+  "kind": "factor-minier.data-backup-index.v1",
+  "schema_version": 1
+}

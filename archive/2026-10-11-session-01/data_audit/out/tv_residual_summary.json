@@ -1,0 +1,114 @@
+{
+ "MNQ": {
+  "regular": {
+   "n": 1738,
+   "exact": 99.25,
+   "le2": 99.37,
+   "gt2": 11
+  },
+  "merged_holiday": {
+   "n": 49,
+   "exact": 91.84,
+   "le2": 91.84,
+   "gt2": 4
+  },
+  "short_single": {
+   "n": 14,
+   "exact": 57.14,
+   "le2": 64.29,
+   "gt2": 5
+  },
+  "all": {
+   "n": 1801,
+   "exact": 98.72,
+   "le2": 98.89,
+   "gt2": 20,
+   "close_exact": 99.22,
+   "close_le2": 99.33
+  }
+ },
+ "MGC": {
+  "regular": {
+   "n": 2224,
+   "exact": 99.55,
+   "le2": 99.6,
+   "gt2": 9
+  },
+  "merged_holiday": {
+   "n": 74,
+   "exact": 75.68,
+   "le2": 75.68,
+   "gt2": 18
+  },
+  "short_single": {
+   "n": 207,
+   "exact": 98.07,
+   "le2": 98.07,
+   "gt2": 4
+  },
+  "all": {
+   "n": 2505,
+   "exact": 98.72,
+   "le2": 98.76,
+   "gt2": 31,
+   "close_exact": 99.52,
+   "close_le2": 99.52
+  }
+ },
+ "MCL": {
+  "regular": {
+   "n": 1211,
+   "exact": 98.51,
+   "le2": 98.93,
+   "gt2": 13
+  },
+  "merged_holiday": {
+   "n": 34,
+   "exact": 88.24,
+   "le2": 91.18,
+   "gt2": 3
+  },
+  "short_single": {
+   "n": 4,
+   "exact": 75.0,
+   "le2": 75.0,
+   "gt2": 1
+  },
+  "all": {
+   "n": 1249,
+   "exact": 98.16,
+   "le2": 98.64,
+   "gt2": 17,
+   "close_exact": 99.12,
+   "close_le2": 99.28
+  }
+ },
+ "MYM": {
+  "regular": {
+   "n": 1732,
+   "exact": 99.25,
+   "le2": 99.25,
+   "gt2": 13
+  },
+  "merged_holiday": {
+   "n": 49,
+   "exact": 91.84,
+   "le2": 91.84,
+   "gt2": 4
+  },
+  "short_single": {
+   "n": 19,
+   "exact": 63.16,
+   "le2": 68.42,
+   "gt2": 6
+  },
+  "all": {
+   "n": 1800,
+   "exact": 98.67,
+   "le2": 98.72,
+   "gt2": 23,
+   "close_exact": 99.22,
+   "close_le2": 99.28
+  }
+ }
+}

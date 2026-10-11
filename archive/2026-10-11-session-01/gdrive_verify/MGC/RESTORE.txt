@@ -1,0 +1,10 @@
+MGC Factor Minier data restore
+
+Run in this folder:
+
+sha256sum -c SHA256SUMS
+cat MGC-factor-minier-data-20260805.zip.segment-000.txt MGC-factor-minier-data-20260805.zip.segment-001.txt MGC-factor-minier-data-20260805.zip.segment-002.txt > MGC-factor-minier-data-20260805.zip
+sha256sum -c ARCHIVE_SHA256
+unzip -t MGC-factor-minier-data-20260805.zip
+
+Do not edit or open-save the .txt segments; they contain raw binary ZIP bytes.

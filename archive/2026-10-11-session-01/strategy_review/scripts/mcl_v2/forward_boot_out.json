@@ -1,0 +1,13 @@
+{
+ "expected_sumR": 1.65,
+ "sd": 2.71,
+ "p_sum_le_obs": 0.0042,
+ "p_ge6_fullstops": 0.0041,
+ "backtest_fullstop_rate": {
+  "RVM2305": 0.147,
+  "ECF7304": 0.234,
+  "EVL7205": 0.281,
+  "VP": 0.333,
+  "LA": 0.327
+ }
+}

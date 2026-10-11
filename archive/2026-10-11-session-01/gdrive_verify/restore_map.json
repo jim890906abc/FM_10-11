@@ -1,0 +1,2049 @@
+{
+ "drive_folder": "https://drive.google.com/drive/folders/1Xcz2stECgwcN6wiT5QoJoF-0AMZ_QV_Q",
+ "symbols": {
+  "MNQ": {
+   "archive": "MNQ-factor-minier-data-20260805.zip",
+   "archive_sha256": "87f1da42bc91d88e7d7f2708518049b227ae81a41af7045084a7cc382902ab1a",
+   "segments": [
+    {
+     "name": "MNQ-factor-minier-data-20260805.zip.segment-000.txt",
+     "drive_id": "1SBp-ed91GJTj0-Pai-4suQnStnQGX8N6",
+     "sha256": "0dc624b483db84f022bdb5922f433fbaa74f601cec49807758029495374e7f58"
+    },
+    {
+     "name": "MNQ-factor-minier-data-20260805.zip.segment-001.txt",
+     "drive_id": "1JqcNIpawYkLMvTXTiF0wAVI9rszbPLr-",
+     "sha256": "86836fc9f0b56dabc53598bb9f3be22a0a78d89770da79018866b1041679835f"
+    },
+    {
+     "name": "MNQ-factor-minier-data-20260805.zip.segment-002.txt",
+     "drive_id": "1lcb6wsRiaays70MUgi5GF_Gux87S5d_4",
+     "sha256": "19142cced5418435acb7fe6d324933da202cd10d67a331f3936fa1ffd5b7f3da"
+    }
+   ],
+   "files": [
+    {
+     "archive_path": "MNQ/locks/data_locks/.data-authority-activation.lock",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "size": 0,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/.data-authority-activation.lock"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/CURRENT_DATASET.txt",
+     "sha256": "97ec002eaa30b785b55155875684443c26e9ac013c4d4574734d7cf815a51e5c",
+     "size": 61,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/CURRENT_DATASET.txt"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/CURRENT_DATASET_DESCRIPTOR.txt",
+     "sha256": "10d318270978fa260f22ea5e7a8347db59ce2871ced3e13bbb65c77ffa97027d",
+     "size": 118,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/CURRENT_DATASET_DESCRIPTOR.txt"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/CURRENT_DATA_QUALITY_15m.txt",
+     "sha256": "ff73b27dc657589a3022c08b173b4a3e90411fa0d605e8a2b6ebfef68e028d2c",
+     "size": 123,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/CURRENT_DATA_QUALITY_15m.txt"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/CURRENT_DATA_QUALITY_5m.txt",
+     "sha256": "7f95cca9f6aa37ab7b24f41770332823b5cb77d752ecfe3154e8f3ab0876ca29",
+     "size": 123,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/CURRENT_DATA_QUALITY_5m.txt"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/config.json",
+     "sha256": "cd9b04cf774404bd1ef8f3c3805e0d07151b7d7fc9920a38dd61aa23fbb3712d",
+     "size": 3339,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/interval_classifications.csv.gz",
+     "sha256": "6f4f53dc740fc21374fbae9ef6edc2e6a4c6f636990f4123c9aea981a37646e0",
+     "size": 437872,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/manifest.json",
+     "sha256": "cf8c2d939390617ea4343339e9d27d9764f3a336d5348645abeeaed1aadbb63b",
+     "size": 1140,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/off_grid.csv",
+     "sha256": "261f898a3544a7224d3965cdd146ee7d113dc6edb30ef2911d4b65422d2efedf",
+     "size": 249,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+     "sha256": "669f6ef4b6de7c569a1575066fc54641bd61c7a6e6bd58774fdfe5431589a140",
+     "size": 1301051,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/sessions.csv",
+     "sha256": "8edb314ba8b9fa6c69f55e75233a7a0018a876817d5716e041885f4ad7bce35a",
+     "size": 217907,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/config.json",
+     "sha256": "6b0eb79fb8c9bcce18b156873fba9feb7a2aa7ed72fd5d9f5ab99280ebf352e4",
+     "size": 1334,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/interval_classifications.csv.gz",
+     "sha256": "b9875508d00ec681173517a0539a2b81a9b32b0b7da1a57d0e2fa86907c6e7ec",
+     "size": 429799,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/manifest.json",
+     "sha256": "468fe28f1e9a839b0483769533f0903bd5c94aa4cbd547bbb3d9a683ad1279ab",
+     "size": 1140,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/off_grid.csv",
+     "sha256": "420d401bd80592bba34b513f5bf43365ce4f32564b21947d54de1b576cc34fc6",
+     "size": 157,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+     "sha256": "448b6a9b50e3c0a1954cf5b442afd1416d825a11f58acc1fa1d676c0e9f2df83",
+     "size": 1035195,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/sessions.csv",
+     "sha256": "117de4dfd936e53637006005b10a9a1be284072ce0b23ddf2de778acbfa54870",
+     "size": 204645,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/config.json",
+     "sha256": "9c20adbdf8a0f52995a6c599d5a8b19643e76e0403c9dc84b0c2ef214d13bb6a",
+     "size": 3038,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/dataset_descriptor.json",
+     "sha256": "49315ddef2eebfc701d193d8e10fb917bcee53a98722c74a6a6fa51cb0b76815",
+     "size": 1694,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/dataset_descriptor.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+     "sha256": "3c02de6c06e4be1207f222b87e5a6395b7000c608bdbeaa65e5fb2131b1b1228",
+     "size": 1308542,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/manifest.json",
+     "sha256": "9360e0bfb89451c7c99dcb0352bb3dcd22983d26a3136c0615fc83a2dc710aaa",
+     "size": 1285,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/off_grid.csv",
+     "sha256": "0464901b8ff45f797016217f022d50d57bdd6e6b442d395e74a892cfa314e50f",
+     "size": 1861,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/official_data_gap_audit.json",
+     "sha256": "1c018f7d4ee88e4feb94fad33fad4ff1b1584b5b8b41b14d213bd40cd182e82d",
+     "size": 978933,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/sessions.csv",
+     "sha256": "fed684915f29ff873905b6e40b8980c8e719a1f78ecca2fb16f2d5c607b37e4d",
+     "size": 197131,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/config.json",
+     "sha256": "cd9b04cf774404bd1ef8f3c3805e0d07151b7d7fc9920a38dd61aa23fbb3712d",
+     "size": 3339,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/interval_classifications.csv.gz",
+     "sha256": "6f4f53dc740fc21374fbae9ef6edc2e6a4c6f636990f4123c9aea981a37646e0",
+     "size": 437872,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/manifest.json",
+     "sha256": "646e30543a55d12ef5513948873584418644031332dbef71dcb94cd87d689040",
+     "size": 1140,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/off_grid.csv",
+     "sha256": "261f898a3544a7224d3965cdd146ee7d113dc6edb30ef2911d4b65422d2efedf",
+     "size": 249,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+     "sha256": "669f6ef4b6de7c569a1575066fc54641bd61c7a6e6bd58774fdfe5431589a140",
+     "size": 1301051,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/sessions.csv",
+     "sha256": "8edb314ba8b9fa6c69f55e75233a7a0018a876817d5716e041885f4ad7bce35a",
+     "size": 217907,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/config.json",
+     "sha256": "cd9b04cf774404bd1ef8f3c3805e0d07151b7d7fc9920a38dd61aa23fbb3712d",
+     "size": 3339,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/interval_classifications.csv.gz",
+     "sha256": "6f4f53dc740fc21374fbae9ef6edc2e6a4c6f636990f4123c9aea981a37646e0",
+     "size": 437872,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/manifest.json",
+     "sha256": "a7ef7edbae937295877cb1bd759509d1a7fd9367e170fd37ebf2e08b996ba3fd",
+     "size": 1140,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/off_grid.csv",
+     "sha256": "261f898a3544a7224d3965cdd146ee7d113dc6edb30ef2911d4b65422d2efedf",
+     "size": 249,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/official_data_gap_audit.json",
+     "sha256": "825a08a23d017cfa6d13ec6908f2673e15bb96871acc5a29cd7cb1c9242f52c5",
+     "size": 1301875,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/sessions.csv",
+     "sha256": "8edb314ba8b9fa6c69f55e75233a7a0018a876817d5716e041885f4ad7bce35a",
+     "size": 217907,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/007b5d766afe022b96255ea301aac3923141991c3528e00c9869bae745bd909d/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/249e57ea4fc3e08c07a6e39faa3ab7f65a49bfd3e230fdc156cc50e36fb1214e/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/6a2b404363c78b6e7e70bb8d029b870357cd8a4c76fc000f5683ca1ca0e9e07f/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/config.json",
+     "sha256": "fee2a98b4e488038300f7556d7f7b0eedc56c4270e9d8c24b8210329601802ae",
+     "size": 1302,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/dataset_descriptor.json",
+     "sha256": "618cb4eeede8cf76dd180e5c7e9ae89de14a8368fc7cbbbc05a7dc437da5f463",
+     "size": 2374,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/dataset_descriptor.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+     "sha256": "225bf1f00c86951aee9f82cae04fddaa2bc57eb230256725a6701019b7e35df9",
+     "size": 1308420,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/manifest.json",
+     "sha256": "089012798b625f6411dfa005f2ab5c237160dd54cc3ca1be28b22323144e4b3b",
+     "size": 1285,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/off_grid.csv",
+     "sha256": "d1f85b9387b069684e1d34aa030334c420f8323c93f179591b860f3dfe432c65",
+     "size": 157,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+     "sha256": "18c4e47a2ed3a6aa7a13f8b7294b139115e449f87a64893475cf1efc60c021dc",
+     "size": 1038899,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/sessions.csv",
+     "sha256": "0edfa1305d441c205c7ecd7effeaf3ec7cbc6fc8ba4b57a807b4a01523bc748c",
+     "size": 208351,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/config.json",
+     "sha256": "9c20adbdf8a0f52995a6c599d5a8b19643e76e0403c9dc84b0c2ef214d13bb6a",
+     "size": 3038,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/dataset_descriptor.json",
+     "sha256": "49315ddef2eebfc701d193d8e10fb917bcee53a98722c74a6a6fa51cb0b76815",
+     "size": 1694,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/dataset_descriptor.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+     "sha256": "4cd51d51304929b4b95f7e56412311692f21534b7cb802a95843d6b43ea59bb5",
+     "size": 1309362,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/manifest.json",
+     "sha256": "77d0aca8c960a60c41aabe9a003df9064ad1c6e48f8ca737ce43af7babe63e94",
+     "size": 1285,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/off_grid.csv",
+     "sha256": "d1f85b9387b069684e1d34aa030334c420f8323c93f179591b860f3dfe432c65",
+     "size": 157,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/official_data_gap_audit.json",
+     "sha256": "d6b664145e670fa14cea244e27a40ea574781d712ff9bc1927b505aaae8b28f2",
+     "size": 1042678,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/sessions.csv",
+     "sha256": "31dee9813f1d978fa0a1a3b1f2abbc22491867006de9902923f9dc39b8666399",
+     "size": 206620,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/config.json",
+     "sha256": "9c20adbdf8a0f52995a6c599d5a8b19643e76e0403c9dc84b0c2ef214d13bb6a",
+     "size": 3038,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/dataset_descriptor.json",
+     "sha256": "49315ddef2eebfc701d193d8e10fb917bcee53a98722c74a6a6fa51cb0b76815",
+     "size": 1694,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/dataset_descriptor.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+     "sha256": "3c02de6c06e4be1207f222b87e5a6395b7000c608bdbeaa65e5fb2131b1b1228",
+     "size": 1308542,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/manifest.json",
+     "sha256": "cfac7be0beeeba134b00759578b5175f79505449b702ad68ce3df934954519b4",
+     "size": 1285,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/off_grid.csv",
+     "sha256": "0464901b8ff45f797016217f022d50d57bdd6e6b442d395e74a892cfa314e50f",
+     "size": 1861,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/official_data_gap_audit.json",
+     "sha256": "1c018f7d4ee88e4feb94fad33fad4ff1b1584b5b8b41b14d213bd40cd182e82d",
+     "size": 978933,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/sessions.csv",
+     "sha256": "fed684915f29ff873905b6e40b8980c8e719a1f78ecca2fb16f2d5c607b37e4d",
+     "size": 197131,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/config.json",
+     "sha256": "9c20adbdf8a0f52995a6c599d5a8b19643e76e0403c9dc84b0c2ef214d13bb6a",
+     "size": 3038,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/dataset_descriptor.json",
+     "sha256": "49315ddef2eebfc701d193d8e10fb917bcee53a98722c74a6a6fa51cb0b76815",
+     "size": 1694,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/dataset_descriptor.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+     "sha256": "4cd51d51304929b4b95f7e56412311692f21534b7cb802a95843d6b43ea59bb5",
+     "size": 1309362,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/manifest.json",
+     "sha256": "aab720d0d4b131b85ef1da39e9194f84601aea57ee5baa7cb2285ca050b43d99",
+     "size": 1285,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/off_grid.csv",
+     "sha256": "d1f85b9387b069684e1d34aa030334c420f8323c93f179591b860f3dfe432c65",
+     "size": 157,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/official_data_gap_audit.json",
+     "sha256": "cce071fc0b92541b60427aeb620ba6bc92e9f824da6bf8f03213a07f5c06b13e",
+     "size": 1042678,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/sessions.csv",
+     "sha256": "9edd650b4b5032a5c3983a9f2c77f7d27ffdd5b7d4c67c56f089c8b8bdf23388",
+     "size": 206620,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/config.json",
+     "sha256": "fee2a98b4e488038300f7556d7f7b0eedc56c4270e9d8c24b8210329601802ae",
+     "size": 1302,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/dataset_descriptor.json",
+     "sha256": "618cb4eeede8cf76dd180e5c7e9ae89de14a8368fc7cbbbc05a7dc437da5f463",
+     "size": 2374,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/dataset_descriptor.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+     "sha256": "225bf1f00c86951aee9f82cae04fddaa2bc57eb230256725a6701019b7e35df9",
+     "size": 1308420,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/manifest.json",
+     "sha256": "552d865e74d4e2a4e993634f33d09124e165b4da4706d2da65d7b4ccb60fc26f",
+     "size": 1285,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/off_grid.csv",
+     "sha256": "d1f85b9387b069684e1d34aa030334c420f8323c93f179591b860f3dfe432c65",
+     "size": 157,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+     "sha256": "18c4e47a2ed3a6aa7a13f8b7294b139115e449f87a64893475cf1efc60c021dc",
+     "size": 1038899,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/sessions.csv",
+     "sha256": "0edfa1305d441c205c7ecd7effeaf3ec7cbc6fc8ba4b57a807b4a01523bc748c",
+     "size": 208351,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/98c9ecc4a3e42fe8dfc41f632f581d60270810966bc1c8e94eaa6cbc5cbb6b2d/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d7cdd42421bb1946db55de0f3269134b5084800346b24321194aad3d3eeb616d/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/config.json",
+     "sha256": "6b0eb79fb8c9bcce18b156873fba9feb7a2aa7ed72fd5d9f5ab99280ebf352e4",
+     "size": 1334,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/interval_classifications.csv.gz",
+     "sha256": "b9875508d00ec681173517a0539a2b81a9b32b0b7da1a57d0e2fa86907c6e7ec",
+     "size": 429799,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/manifest.json",
+     "sha256": "07e139cb9d6ca37e92978c57685981ec9e05c93f3ca9a8720f2a1733c7e02347",
+     "size": 1140,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/off_grid.csv",
+     "sha256": "420d401bd80592bba34b513f5bf43365ce4f32564b21947d54de1b576cc34fc6",
+     "size": 157,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+     "sha256": "448b6a9b50e3c0a1954cf5b442afd1416d825a11f58acc1fa1d676c0e9f2df83",
+     "size": 1035195,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/official_data_gap_audit.json",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/sessions.csv",
+     "sha256": "117de4dfd936e53637006005b10a9a1be284072ce0b23ddf2de778acbfa54870",
+     "size": 204645,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/0703bdd9280c6934edcf312025eb27c65b861bc075c78cb8232987327f05819a/sessions.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/f4ebe279917298596f9b71a7acce8aa544a2dc6fa938f32aeef21fab465763e3/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/config.json",
+     "sha256": "9c20adbdf8a0f52995a6c599d5a8b19643e76e0403c9dc84b0c2ef214d13bb6a",
+     "size": 3038,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/config.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/config.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/dataset_descriptor.json",
+     "sha256": "49315ddef2eebfc701d193d8e10fb917bcee53a98722c74a6a6fa51cb0b76815",
+     "size": 1694,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/a5e46e460b7e9058bf86ec46fdce47aa5b7ba8f2b909d4411ee5527b33c145a3/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/d72010093b9504e0799887f6486e71981fdeb36161fe69a8a4544b81ab1654e4/dataset_descriptor.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/dataset_descriptor.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+     "sha256": "3c02de6c06e4be1207f222b87e5a6395b7000c608bdbeaa65e5fb2131b1b1228",
+     "size": 1308542,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/factor_minier_pure_ai/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/interval_classifications.csv.gz",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/interval_classifications.csv.gz"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/manifest.json",
+     "sha256": "46b56eaac2f9a7bd650de5183618a2fcf88dff86f0a895da1060ebd430aed004",
+     "size": 1285,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/off_grid.csv",
+     "sha256": "0464901b8ff45f797016217f022d50d57bdd6e6b442d395e74a892cfa314e50f",
+     "size": 1861,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/09fdf434289a022655883d3dafecdb372fc233d31255189a9c08f30697b4c1d3/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/c5648c5556ab118a0805c327af47cc6ac9cc57acd58c8c898255a170ae54ab38/off_grid.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/off_grid.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/official_data_gap_audit.json",
+     "sha256": "740bf140b32cdd645781b5bb11be5341c49e530e859d0f5496083ff28db14e86",
+     "size": 996243,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/official_data_gap_audit.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/sessions.csv",
+     "sha256": "57809d47d3a6a78459a91ae1b08b48a551d735e56529533e309e2df4c3e1e3c8",
+     "size": 214441,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/data-evidence/fded29fa98d816d28870628cb838d86fa5145867b1b897721895eee739c661d4/sessions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/manifest.json",
+     "sha256": "103f3d0287ebd857eaa3ab77e4298c334476fbdfdb079534b964a7bb5d7c6a57",
+     "size": 1712,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630/manifest.json",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/report.md",
+     "sha256": "82b4c6fa27c855e2307cfcc83b876e92248a3c014b75f7e7fea572bc718d744f",
+     "size": 1584,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MNQ/report.md"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/roll_close_to_close_coefficients.csv",
+     "sha256": "45f67cb7914cea66703260bf03b9881995a9a8bb1bec7dce17cfeb224d3fa023",
+     "size": 5104,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630/roll_close_to_close_coefficients.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/roll_close_to_close_coefficients.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/locks/data_locks/segment_offsets.csv",
+     "sha256": "72ef01e7cbce01a30122aaf4c6f8c9d1f07b4ad93d0603a67c427ad4185f428f",
+     "size": 1338,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630/segment_offsets.csv",
+      "/home/test/Codex/factor_minier/data_locks/MNQ/segment_offsets.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/MNQ_tv_official_badj_15min_bars.csv",
+     "sha256": "bd859cbe17f5c6581f08422a613340544e914995379ac46f2eb443550313ccf0",
+     "size": 10648460,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_15min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_15min_bars.csv",
+      "/home/test/Codex/factor_minier_pure_ai/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_15min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_15min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_15min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_15min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/MNQ_tv_official_badj_1min_bars.csv",
+     "sha256": "90f6072681420d42eb8a3617ab8e2440dc553a70acbf91860901d5132a8c527b",
+     "size": 234036876,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_1min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_1min_bars.csv",
+      "/home/test/Codex/factor_minier_pure_ai/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_1min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_1min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_1min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_1min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/MNQ_tv_official_badj_30min_bars.csv",
+     "sha256": "ebf8a38b5ba66c824c4d11b4321a3301b72efc1ac732d4b324b48ca3466a4efe",
+     "size": 5366370,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_30min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_30min_bars.csv",
+      "/home/test/Codex/factor_minier_pure_ai/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_30min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_30min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_30min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_30min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/MNQ_tv_official_badj_5min_bars.csv",
+     "sha256": "7ba387404c3ab34d1e62120ffb1c3fb70b57895103d11688516b46948ba1c65b",
+     "size": 31683860,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_5min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_5min_bars.csv",
+      "/home/test/Codex/factor_minier_pure_ai/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_5min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_5min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_5min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_5min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/MNQ_tv_official_badj_60min_bars.csv",
+     "sha256": "46b8f6086bed37d2077ea34202efb4e3b9a838ccf854c4261db82bc68f4be6a4",
+     "size": 2701088,
+     "local_paths": [
+      "/home/test/Codex/exports/factor-minier-v2-current-20260804-head942bc548-v1/portable-workspace/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_60min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_60min_bars.csv",
+      "/home/test/Codex/factor_minier_pure_ai/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_60min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy.iCdXde/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_60min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-prepare-copy2.zx7ckk/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_60min_bars.csv",
+      "/home/test/Codex/fm-pure-ai-recovery-e2e.9skr3n/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/MNQ_tv_official_badj_60min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/manifest.json",
+     "sha256": "121cf2826ebcb3b76e7ef39f42cd979d9a526d16c77ac8a1e56823d5b66631b5",
+     "size": 10133,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/mnq_calendar_quality_flags.csv",
+     "sha256": "42857071af9bb08f730218f9098d8730a25ad636d7127d3395046d24f4034658",
+     "size": 179237,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/mnq_calendar_quality_flags.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/roll_close_to_close_coefficients.csv",
+     "sha256": "9236cc718903b600681f528e45d7f11960503e346f54edf6010668b92d21a514",
+     "size": 6658,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/roll_close_to_close_coefficients.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/segment_offsets.csv",
+     "sha256": "58a0a758af8802c9f82acd574a1b73d76d421e979e7942a2251f965b9c0d19b9",
+     "size": 3298,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/segment_offsets.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/ny1800_badj/source_session_dispositions.csv",
+     "sha256": "3fe2f3a22082ed4223289da61e52ec45cb047d224b4e5c696bb0f10155f3f6cb",
+     "size": 111334,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/mnq_tv_official_badj_close2close_20190414_20260630_ny1800_v1/source_session_dispositions.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/condition.json",
+     "sha256": "892aa5f64701587197a583612e5dfcbe759f05275dc592f469b237936f4b5283",
+     "size": 273339,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/condition.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20190414-20191231.ohlcv-1m.dbn.zst",
+     "sha256": "7ede7398dcfbb4f29b90c08144cd0b5d29a92b385aecbdea1608902bd8e3d5f1",
+     "size": 3881589,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20190414-20191231.ohlcv-1m.dbn.zst",
+      "/home/test/Codex/factor_minier_pure_ai/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20190414-20191231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20200101-20201231.ohlcv-1m.dbn.zst",
+     "sha256": "c2fd67d7342b185366ba1b9d4ce43785d07e8775dd877a5679393cfe7e60c93d",
+     "size": 7578586,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20200101-20201231.ohlcv-1m.dbn.zst",
+      "/home/test/Codex/factor_minier_pure_ai/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20200101-20201231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20210101-20211231.ohlcv-1m.dbn.zst",
+     "sha256": "4a827d347bdc7746d470796d306f1634d6843c2381e599c39832eb42f59bdf16",
+     "size": 8166835,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20210101-20211231.ohlcv-1m.dbn.zst",
+      "/home/test/Codex/factor_minier_pure_ai/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20210101-20211231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst",
+     "sha256": "0a70c956675d9a69a340a3fe11f0a3e1fd01b2ec62cf881ea02889797d5f1049",
+     "size": 9271812,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst",
+      "/home/test/Codex/factor_minier_pure_ai/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst",
+     "sha256": "cae253a2831382637e2c610874313d4eafc43db57b4836b58102a32081113d8e",
+     "size": 8863884,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst",
+      "/home/test/Codex/factor_minier_pure_ai/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst",
+     "sha256": "40b1bc5ede415623caf5ecc24fe210ed93e7188c764e0553e125951b598ea94e",
+     "size": 9629201,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst",
+      "/home/test/Codex/factor_minier_pure_ai/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst",
+     "sha256": "df922d71b06488f2231072d97bb36b414425089558de73b6fe408e46d2aecddb",
+     "size": 10007167,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst",
+      "/home/test/Codex/factor_minier_pure_ai/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst",
+     "sha256": "47de90837e09f63fd4ec3709e0c0070c6c6086b9aba0f13896db00d3c8a63a5b",
+     "size": 5099855,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst",
+      "/home/test/Codex/factor_minier_pure_ai/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/manifest.json",
+     "sha256": "d4ba85def0bb433267eadeec5c429725bbc8a2a10c0fa3151deb81b925f22a10",
+     "size": 5199,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/batch_downloads/GLBX-20260711-QMQG3T4TMA/metadata.json",
+     "sha256": "bd9870020c206ecf1b73290f0f3db36cca21f7fc269583eca3fd4e7e738dc3a2",
+     "size": 1302,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/batch_downloads/GLBX-20260711-QMQG3T4TMA/metadata.json"
+     ]
+    },
+    {
+     "archive_path": "MNQ/raw_databento/resolved_contracts.csv",
+     "sha256": "fd660f632ddfaa9a9fff87c0078dd86e5e8fce8914b58a107d51e6b79e31a50c",
+     "size": 1385,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/resolved_contracts.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/roll_inputs/resolved_contracts.csv",
+     "sha256": "fd660f632ddfaa9a9fff87c0078dd86e5e8fce8914b58a107d51e6b79e31a50c",
+     "size": 1385,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/raw_imports/factor_minier_raw_20260711_6e44c77f/raw/databento/MNQ/resolved_contracts.csv"
+     ]
+    },
+    {
+     "archive_path": "MNQ/tv_daily/CME_MINI_MNQ1!, 1D.csv",
+     "sha256": "ac5420bba11d770c70790e8b747c424eb34960658878ca7637dc3636454c7cfd",
+     "size": 77599,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MNQ/CME_MINI_MNQ1!, 1D.csv"
+     ]
+    }
+   ]
+  },
+  "MGC": {
+   "archive": "MGC-factor-minier-data-20260805.zip",
+   "archive_sha256": "383bef2d54ecca95fdfb36637939584f053d782c7d1e929f924daabd353e881f",
+   "segments": [
+    {
+     "name": "MGC-factor-minier-data-20260805.zip.segment-000.txt",
+     "drive_id": "1O1meN81e82ONCKdz7spI8nbcd6m_7ecD",
+     "sha256": "6f141006cbcaf3e762bf4bbff5bf1885862a1f084f9ee4d69e3669b4f6b45629"
+    },
+    {
+     "name": "MGC-factor-minier-data-20260805.zip.segment-001.txt",
+     "drive_id": "1VrpGFbZBDIa-XxjpZacDCXkF_6Dlzp59",
+     "sha256": "0336b0fc7550b1f9d783d1b24c8782afd2418140a4fb47cd9edd73cdc7ed5c3d"
+    },
+    {
+     "name": "MGC-factor-minier-data-20260805.zip.segment-002.txt",
+     "drive_id": "1DinHPpxOpOSj5Cvmv5sI40oUajKj0SVO",
+     "sha256": "06206b67ade5d79e7eaceb96557f011256bd4a0ad983f0c6ec9e958743b4ef46"
+    }
+   ],
+   "files": [
+    {
+     "archive_path": "MGC/locks/data_locks/CURRENT_DATASET.txt",
+     "sha256": "b91b1800c33446fe1624b94ee31db21aaa0a92ba562378a22259afa110e66d3d",
+     "size": 61,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MGC/CURRENT_DATASET.txt"
+     ]
+    },
+    {
+     "archive_path": "MGC/locks/data_locks/manifest.json",
+     "sha256": "e5445515c53682f95a7d0aaac9a37d0bbbd521a120dbe51c2e7e22dfcb41f157",
+     "size": 2394,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MGC/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MGC/locks/data_locks/report.md",
+     "sha256": "299b61a59ab3ec2b83e05f3cc8ab178f2ca3c904eb2d340bcace38a92eef9906",
+     "size": 1079,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MGC/report.md"
+     ]
+    },
+    {
+     "archive_path": "MGC/locks/data_locks/roll_close_to_close_coefficients.csv",
+     "sha256": "3f08b608fd5a3031a2e1b5b38be8fcbef2696fd628d444e5e29b6fe52ebbf884",
+     "size": 10951,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/roll_close_to_close_coefficients.csv",
+      "/home/test/Codex/factor_minier/data_locks/MGC/roll_close_to_close_coefficients.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/locks/data_locks/segment_offsets.csv",
+     "sha256": "8ee239e97d2b763a6741e3e9e94cde3e7cf68f61f4e349fc5c3035706dbefc4d",
+     "size": 6174,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/segment_offsets.csv",
+      "/home/test/Codex/factor_minier/data_locks/MGC/segment_offsets.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/locks/data_locks/tv_daily_parity_holiday_excluded_v1.json",
+     "sha256": "1c37dda6cc192b43833524b8e9c12f8156589078b1c345952c0626e9cdd22384",
+     "size": 158671,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MGC/tv_daily_parity_holiday_excluded_v1.json"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/MGC_tv_official_badj_15min_bars.csv",
+     "sha256": "1543e5c82379842da9c23fae2ecee7bdd8b5c3d5a993df81f1e1be90c0538b41",
+     "size": 13464486,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/MGC_tv_official_badj_15min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/MGC_tv_official_badj_1min_bars.csv",
+     "sha256": "f13c05633b4a23d5c76620bccaf76c65536e30463e008fe2b144fb09555d8dad",
+     "size": 309323457,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/MGC_tv_official_badj_1min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/MGC_tv_official_badj_30min_bars.csv",
+     "sha256": "fb3d3fe234af3b2d1b09bf0e8158daf838af703971ed85fa8f2a3f8c52e97853",
+     "size": 6775186,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/MGC_tv_official_badj_30min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/MGC_tv_official_badj_5min_bars.csv",
+     "sha256": "57b9cae64290c1eef43f7ab6ebf93a5ee73b40aab99d08a66eb26fed4c611083",
+     "size": 39391165,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/MGC_tv_official_badj_5min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/MGC_tv_official_badj_60min_bars.csv",
+     "sha256": "818ca00888db267bbc9b5ef241e9376fd1ca1963df31d7b2b7da8237a1443bef",
+     "size": 3409400,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/MGC_tv_official_badj_60min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/manifest.json",
+     "sha256": "509c016e05b5266b2916e8c261e0cdfa8b74b87b8cb30303490bea778cadb41a",
+     "size": 10825,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/mgc_calendar_quality_flags.csv",
+     "sha256": "28180f49fbc3dc6e1898897c2d8ccbda17c82bd0d79a42a250950af743c8b35c",
+     "size": 240708,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/mgc_calendar_quality_flags.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/roll_close_to_close_coefficients.csv",
+     "sha256": "3f08b608fd5a3031a2e1b5b38be8fcbef2696fd628d444e5e29b6fe52ebbf884",
+     "size": 10951,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/roll_close_to_close_coefficients.csv",
+      "/home/test/Codex/factor_minier/data_locks/MGC/roll_close_to_close_coefficients.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/segment_offsets.csv",
+     "sha256": "8ee239e97d2b763a6741e3e9e94cde3e7cf68f61f4e349fc5c3035706dbefc4d",
+     "size": 6174,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/segment_offsets.csv",
+      "/home/test/Codex/factor_minier/data_locks/MGC/segment_offsets.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/ny1800_badj/source_session_dispositions.csv",
+     "sha256": "66f29ed4e3c826369f4c83b45b28f2460bae866413393ab87aa9aaa5e12176bb",
+     "size": 154837,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/mgc_tv_official_badj_close2close_20160701_20260630_ny1800_v1/source_session_dispositions.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/condition.json",
+     "sha256": "bc85fd05e4d2c736eafcf7c8ab28937b0c2136f7ecd73e52170e902e8645b956",
+     "size": 377853,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/condition.json"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20160701-20161231.ohlcv-1m.dbn.zst",
+     "sha256": "1266e56aafce9e481da50ee90780ff2d84f322ac259dc52d5252afcf873d9a1d",
+     "size": 1444549,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20160701-20161231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20170101-20171231.ohlcv-1m.dbn.zst",
+     "sha256": "174c017ebbeed46491b27ecdefb87bea0fad257029f6a194087210bfd338c62e",
+     "size": 2903629,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20170101-20171231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20180101-20181231.ohlcv-1m.dbn.zst",
+     "sha256": "dd3d75e940c6837fb9ddaf26a4e66c2aab9a15e0183f384e7353018e94cecf1d",
+     "size": 3350339,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20180101-20181231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20190101-20191231.ohlcv-1m.dbn.zst",
+     "sha256": "1b12f497ddd7bf4a47402f443379948e8c6bcd51615a18f410020268c6dc5ad9",
+     "size": 4522004,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20190101-20191231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20200101-20201231.ohlcv-1m.dbn.zst",
+     "sha256": "1eb1ae373000d8144720734043159bd2087dc9057265fde753df2cc9abdd8027",
+     "size": 6191822,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20200101-20201231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20210101-20211231.ohlcv-1m.dbn.zst",
+     "sha256": "b9ca197c89dd9e038c4676f1038c9d28562b27efb7b329a10a481acaed677fc7",
+     "size": 6016181,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20210101-20211231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst",
+     "sha256": "56786d329b7bc1584dc7d369820228fbad3669cc797e0992c6c7446a44aa9770",
+     "size": 6257317,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst",
+     "sha256": "3fffcfa6b19f641e9f2e884dda0e5b0644400240fd5bdc1a098c65e308529f7a",
+     "size": 6214029,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst",
+     "sha256": "170a0e14c9bd75e2d6aaa06b96f7b1fcb85e833fbfcf5e448af9a64e4c3988bd",
+     "size": 7212761,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst",
+     "sha256": "9c2927426e98fc0707ddf796207d8db3a9b03626902590fda3e0a4dbd0adb572",
+     "size": 8974578,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst",
+     "sha256": "051010a44f20d1fb15467e0db2aee3088e84005065b31af392f219328577557a",
+     "size": 5113171,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/manifest.json",
+     "sha256": "1dbf4f41dfd9f3f39535fe9006786ff0c7c08380eaa779b55fe2fc20bcf8de62",
+     "size": 6794,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MGC/raw_databento/metadata.json",
+     "sha256": "25f76a69668ceb00aa58ea8fd7f4327f779d4351e8d97f8a19ec73fa859f1b9b",
+     "size": 1759,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/GLBX-20260717-K5KJLYN9CY/metadata.json"
+     ]
+    },
+    {
+     "archive_path": "MGC/roll_inputs/contract_schedule.csv",
+     "sha256": "95c3bf8725e612cbc3415414bf9e55a8176a48c421be2f5ed14eed5ebfef3f39",
+     "size": 2442,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/authority_inputs_ny1800_v1/contract_schedule.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/roll_inputs/manifest.json",
+     "sha256": "076c1bae548418aec20ee3fbeafdb3642edec04e715d3dbd49385a74c7d52897",
+     "size": 2024,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/authority_inputs_ny1800_v1/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MGC/roll_inputs/roll_reference_schedule.csv",
+     "sha256": "2f22361f659c34d46e85f1d556fa0028ba9ccfacafe58b35262e71dd49f4a614",
+     "size": 2208,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/authority_inputs_ny1800_v1/roll_reference_schedule.csv"
+     ]
+    },
+    {
+     "archive_path": "MGC/tv_daily/COMEX_MINI_MGC1!, 1D.csv",
+     "sha256": "b0b0ee454daa111797e03bbef4d64ce47c796dcaa87fdf8e732d740c31bef516",
+     "size": 295241,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MGC/COMEX_MINI_MGC1!, 1D.csv"
+     ]
+    }
+   ]
+  },
+  "MCL": {
+   "archive": "MCL-factor-minier-data-20260805.zip",
+   "archive_sha256": "8678e6f3817766b72ebfa2acbe73ea59099034d14c28c27ac3267536bbe66029",
+   "segments": [
+    {
+     "name": "MCL-factor-minier-data-20260805.zip.segment-000.txt",
+     "drive_id": "1eC8d-BJ95SKdm_939Y4-YUabv_dzja39",
+     "sha256": "318a3e5e25c182604d497fe4e7dac94ad3dbd44fceb7707cbb8071f3494382b3"
+    },
+    {
+     "name": "MCL-factor-minier-data-20260805.zip.segment-001.txt",
+     "drive_id": "1kM3VKOC1K3QrtL8SH8etKLRuIVaME4ys",
+     "sha256": "87dc666bfae245a18417103fd50bde7e17246f9a6254fe96406622467fa8a06f"
+    }
+   ],
+   "files": [
+    {
+     "archive_path": "MCL/locks/data_locks/CURRENT_DATASET.txt",
+     "sha256": "349b8693336e4151c8d7a01ca199e144898653c1fd84ea92fec46f1eaa158be7",
+     "size": 61,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MCL/CURRENT_DATASET.txt"
+     ]
+    },
+    {
+     "archive_path": "MCL/locks/data_locks/manifest.json",
+     "sha256": "e4c73d44f28b30df056631baf862ea872dad9ca6c11ffb605310867d187e0c48",
+     "size": 2352,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MCL/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MCL/locks/data_locks/manifest_quality_v1.json",
+     "sha256": "2b70e252f224a4169138f76d5d3de4c8dd4e328432beb2f55267cd92d95aec7e",
+     "size": 3703,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MCL/manifest_quality_v1.json"
+     ]
+    },
+    {
+     "archive_path": "MCL/locks/data_locks/report.md",
+     "sha256": "0065928928631f2f80773e9a22f3f2bfb1f08cd5d6ddbeaddbcbd15c1727c78d",
+     "size": 1116,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MCL/report.md"
+     ]
+    },
+    {
+     "archive_path": "MCL/locks/data_locks/roll_close_to_close_coefficients.csv",
+     "sha256": "9a9fb56a2450e2f54eaeb944fcaf8257233146a93c05b998a5b85de62678f82c",
+     "size": 13345,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/roll_close_to_close_coefficients.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/roll_close_to_close_coefficients.csv",
+      "/home/test/Codex/factor_minier/data_locks/MCL/roll_close_to_close_coefficients.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/locks/data_locks/segment_offsets.csv",
+     "sha256": "9d1be3ff35f3f5fe580acad6d4f3efe0f8d3fe01bd31cc6e8eeb0aa284d33bad",
+     "size": 6633,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/segment_offsets.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/segment_offsets.csv",
+      "/home/test/Codex/factor_minier/data_locks/MCL/segment_offsets.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/locks/data_locks/tv_daily_parity_holiday_excluded_v1.json",
+     "sha256": "b4fc7fbc63b3845257d4a65c7a7706bb8791651da7e602c1388353ff76be4a3d",
+     "size": 91899,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MCL/tv_daily_parity_holiday_excluded_v1.json"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/MCL_tv_official_badj_15min_bars.csv",
+     "sha256": "3556529bde4bef61057db9e91c611efd59465a2594115bd6a17bc324c7cb8af4",
+     "size": 6318933,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/MCL_tv_official_badj_15min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/MCL_tv_official_badj_15min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/MCL_tv_official_badj_1min_bars.csv",
+     "sha256": "b49e603dcfeba14aec7256ceb9d9432e3e161c89012fb4e08ea3412364f270d5",
+     "size": 146398006,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/MCL_tv_official_badj_1min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/MCL_tv_official_badj_1min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/MCL_tv_official_badj_30min_bars.csv",
+     "sha256": "1cdcc1975e44af192d231d84555f084c8026f007ee0a83e5e719c00821967834",
+     "size": 3177833,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/MCL_tv_official_badj_30min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/MCL_tv_official_badj_30min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/MCL_tv_official_badj_5min_bars.csv",
+     "sha256": "e79b688b542f3779e445440b3748e6f180a2e24d4eb639c67cd6b964fe7e2f82",
+     "size": 18770263,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/MCL_tv_official_badj_5min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/MCL_tv_official_badj_5min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/MCL_tv_official_badj_60min_bars.csv",
+     "sha256": "2563234ea0a6b6cfc36d350e1c5312a5f388bc676ab229c522083ef1a9ae597f",
+     "size": 1598577,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/MCL_tv_official_badj_60min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/MCL_tv_official_badj_60min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/manifest.json",
+     "sha256": "befd7474c66c80a6bba766276ed70c4653150aaee9f19e473286810e469c77f6",
+     "size": 10354,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/mcl_calendar_quality_flags.csv",
+     "sha256": "41adb7c27526eae64aa0d138d8e2ec9ae8c921fb7c763e193ad6ecc747dc6d11",
+     "size": 120659,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/mcl_calendar_quality_flags.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/roll_close_to_close_coefficients.csv",
+     "sha256": "9a9fb56a2450e2f54eaeb944fcaf8257233146a93c05b998a5b85de62678f82c",
+     "size": 13345,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/roll_close_to_close_coefficients.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/roll_close_to_close_coefficients.csv",
+      "/home/test/Codex/factor_minier/data_locks/MCL/roll_close_to_close_coefficients.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/segment_offsets.csv",
+     "sha256": "9d1be3ff35f3f5fe580acad6d4f3efe0f8d3fe01bd31cc6e8eeb0aa284d33bad",
+     "size": 6633,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/segment_offsets.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/segment_offsets.csv",
+      "/home/test/Codex/factor_minier/data_locks/MCL/segment_offsets.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/ny1800_badj/source_session_dispositions.csv",
+     "sha256": "b170cd9e71a6a10f536acfdac360313a087f0475508eb34a8df5a9e86ea42136",
+     "size": 78046,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3/source_session_dispositions.csv",
+      "/home/test/Codex/factor_minier/data/official/MCL/mcl_tv_official_badj_close2close_20210712_20260630_ny1800_v3_quality_v1/source_session_dispositions.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/condition.json",
+     "sha256": "1072e34550ccc4b54514790aa724eb618b6730ca893d9bd6ba09291874187938",
+     "size": 188983,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/condition.json"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/glbx-mdp3-20210712-20211231.ohlcv-1m.dbn.zst",
+     "sha256": "576e6f72e1677107c320666646eb56976e30880cacef5c278b394a0f800288b2",
+     "size": 3675062,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/glbx-mdp3-20210712-20211231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst",
+     "sha256": "de53f3971654bd3a9e93807b22174b0f5dc0506b42a77845d0d4f782f8235901",
+     "size": 9322306,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst",
+     "sha256": "188808e993355431288f38461d651608cd6e75e0657fd531e02b2e1617e451c1",
+     "size": 8420360,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst",
+     "sha256": "9e818a0e6e3a11e20fe419f8b789246e6ab591e06f248313ec29da6f48cd8ca2",
+     "size": 8332399,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst",
+     "sha256": "d76e07d981edf32fe4a5806a3d25fbbad34a86c2fb3a866e1c961f4a747cca01",
+     "size": 7885719,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst",
+     "sha256": "9d64c0aecafc8a167b07488771972b96a10f08dd03715326410fe005af937508",
+     "size": 5288599,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/manifest.json",
+     "sha256": "754b937ec3b5dc76363e616d5f937de359bed0b6d29568f628106d4a5d2f6ad1",
+     "size": 4134,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MCL/raw_databento/metadata.json",
+     "sha256": "3f151cab141494c0b90476ed215d9cecb4285692b382b09cbbec10ff90669394",
+     "size": 1953,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/GLBX-20260717-V3AFBFDQWK/metadata.json"
+     ]
+    },
+    {
+     "archive_path": "MCL/roll_inputs/contract_schedule.csv",
+     "sha256": "db2b3c6915afcccd8dcd78328b6f88bb81cdb0ee131068a8d80ca3d286ac9b27",
+     "size": 2980,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/authority_inputs_ny1800_v1/contract_schedule.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/roll_inputs/manifest.json",
+     "sha256": "35bba10963b1624e53997e4c3e6a41197fa274fc0981a721ab6deef115afa619",
+     "size": 1568,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/authority_inputs_ny1800_v1/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MCL/roll_inputs/roll_reference_schedule.csv",
+     "sha256": "1ce77bf86a808fede481ee54f8f53168d72538d3a83ad544e7d4787d1633969c",
+     "size": 2638,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/authority_inputs_ny1800_v1/roll_reference_schedule.csv"
+     ]
+    },
+    {
+     "archive_path": "MCL/tv_daily/NYMEX_MCL1!, 1D.csv",
+     "sha256": "06a2d46db76980d93b2bcbc1a3bf2dcce2fb530da21e2ab8b4b5dc2b8195a39c",
+     "size": 93366,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MCL/NYMEX_MCL1!, 1D.csv"
+     ]
+    }
+   ]
+  },
+  "MYM": {
+   "archive": "MYM-factor-minier-data-20260805.zip",
+   "archive_sha256": "c722dc415ca5bf85f28534148eb3b735f0b654b002a1cc2cf7fc9a5bdaa109cd",
+   "segments": [
+    {
+     "name": "MYM-factor-minier-data-20260805.zip.segment-000.txt",
+     "drive_id": "1vKuis6aeGGbhfD8qeBPha_sJrZoJ0pZr",
+     "sha256": "9a91c741269c0a0422e0876543e15441366c3f5279ee8955735142c25b64ddfa"
+    },
+    {
+     "name": "MYM-factor-minier-data-20260805.zip.segment-001.txt",
+     "drive_id": "1Lu_DflcV2QoRTO2w1Je0ByhhJFnVHrRM",
+     "sha256": "19af2c89e1debc7fc53da11bdd0d4cb101a23640939fd0c58da96dcb623d0719"
+    }
+   ],
+   "files": [
+    {
+     "archive_path": "MYM/locks/config_bound/mym_diagnostic_data_lock_ny1800_v1_quality_v1.json",
+     "sha256": "1af81b3160a4b6f3a19d56ea2fd139e6ceec66bfc744ed8292769ec4bbb055c8",
+     "size": 3549,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_diagnostic_data_lock_ny1800_v1_quality_v1.json"
+     ]
+    },
+    {
+     "archive_path": "MYM/locks/config_bound/mym_tv_daily_parity_holiday_and_half_day_excluded_v3.json",
+     "sha256": "d62bbe2ebd63ffb5485b1160872c2ea0a311760fdda5f67427e077f52ec087d5",
+     "size": 94254,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_daily_parity_holiday_and_half_day_excluded_v3.json"
+     ]
+    },
+    {
+     "archive_path": "MYM/locks/data_locks/CURRENT_DATASET.txt",
+     "sha256": "350c232613b837fc33245aad9e6f8442236b96b7248067349b174ac543696966",
+     "size": 36,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MYM/CURRENT_DATASET.txt"
+     ]
+    },
+    {
+     "archive_path": "MYM/locks/data_locks/manifest.json",
+     "sha256": "6c53d9a20c167649446e41b7643e9c206130da5056f591b3e289ffeb528bec9d",
+     "size": 615,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MYM/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MYM/locks/data_locks/report.md",
+     "sha256": "24d533754db6f814760952175d452486d9ac6775d262819ffb68ad8e151a94f1",
+     "size": 454,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data_locks/MYM/report.md"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/MYM_tv_official_badj_15min_bars.csv",
+     "sha256": "d5e5ec9fc8b9644890972caa8ac82979f9706fd716914b3a7981ab35f3498986",
+     "size": 9127911,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1/MYM_tv_official_badj_15min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/MYM_tv_official_badj_15min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/MYM_tv_official_badj_1min_bars.csv",
+     "sha256": "6b015eaed17c1dd610f4e56e2f29c8c88e3113b8fc08063cdb3e96c515bca798",
+     "size": 242426407,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1/MYM_tv_official_badj_1min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/MYM_tv_official_badj_1min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/MYM_tv_official_badj_30min_bars.csv",
+     "sha256": "48a0d4381d814f5c3fd6fc61a66e1f47ef3f9fc0d45304f3e459d75ba99855be",
+     "size": 4604274,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1/MYM_tv_official_badj_30min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/MYM_tv_official_badj_30min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/MYM_tv_official_badj_5min_bars.csv",
+     "sha256": "32150cc55d51b946ae844a2763fcaa54fb3d3a4c159b087e2a399d1c0dd4036f",
+     "size": 27092146,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1/MYM_tv_official_badj_5min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/MYM_tv_official_badj_5min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/MYM_tv_official_badj_60min_bars.csv",
+     "sha256": "da27a8127eccb1261dd04d891149409bfcef8353951d2b19403ca47a0ffb608c",
+     "size": 2317209,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1/MYM_tv_official_badj_60min_bars.csv",
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/MYM_tv_official_badj_60min_bars.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/manifest.json",
+     "sha256": "ee20c783229df5824bd53998648f9604048551d0cdfd883a718e92fa8246b38a",
+     "size": 10395,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/mym_calendar_quality_flags.csv",
+     "sha256": "dde4a85f92bf96cb9382a09aadb8389b6630e7758fa001cc8614701d82291ccf",
+     "size": 176411,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/mym_calendar_quality_flags.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/roll_close_to_close_coefficients.csv",
+     "sha256": "ec3894b2836a66690e147d7d81f27fed68341589f34ca54fd7e88435fbad3263",
+     "size": 6432,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1/roll_close_to_close_coefficients.csv",
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/roll_close_to_close_coefficients.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/segment_offsets.csv",
+     "sha256": "e467c29f674df9a4640d15d05b201ba4440fcc47732dc029b863cceb304d75e3",
+     "size": 3747,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1/segment_offsets.csv",
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/segment_offsets.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/ny1800_badj/source_session_dispositions.csv",
+     "sha256": "cde58e570abacad2d4135f697408ab6c773f8fa1b5f55eb2efeff7e8838a94cb",
+     "size": 110517,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1/source_session_dispositions.csv",
+      "/home/test/Codex/factor_minier/data/official/MYM/mym_tv_official_badj_close2close_20190506_20260630_ny1800_v1_quality_v1/source_session_dispositions.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/condition.json",
+     "sha256": "b857de8c077e9f8f1114376dfdc381d140703b772d2c9c5930c31e14d989ff02",
+     "size": 271059,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/condition.json"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/glbx-mdp3-20190506-20191231.ohlcv-1m.dbn.zst",
+     "sha256": "7d909d174dd2283ec3f39d0d1444869ea1e5204acf989e593b595796ed335dd1",
+     "size": 3002208,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/glbx-mdp3-20190506-20191231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/glbx-mdp3-20200101-20201231.ohlcv-1m.dbn.zst",
+     "sha256": "c77c61f6d901712e489a7addadcae197d59a3c57b2e765a0931480621b03e091",
+     "size": 6079760,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/glbx-mdp3-20200101-20201231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/glbx-mdp3-20210101-20211231.ohlcv-1m.dbn.zst",
+     "sha256": "4d6bf70ef99a77beca3b7fe2adf874882e8b8c370d9502ee4f56e17e0ca71aa9",
+     "size": 5927471,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/glbx-mdp3-20210101-20211231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst",
+     "sha256": "3d1e4cdfcc414e04cba1b6bae0d76ddf5099e17eb416a153646df57bb25308a0",
+     "size": 6587510,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/glbx-mdp3-20220101-20221231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst",
+     "sha256": "45ca495781609cce27a9e78842d9d83ab1b63b8ce9f25de600ebf3e2ab9ad09d",
+     "size": 5920634,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/glbx-mdp3-20230101-20231231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst",
+     "sha256": "0a3508bed0b0587d85a3824482a522b23131022acc966b2bb10d7f0b1879f902",
+     "size": 6097876,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/glbx-mdp3-20240101-20241231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst",
+     "sha256": "9584fe9947e663d77d86838821fd7cc1b61d910b0ccabbcecf974e798d1a4208",
+     "size": 6324719,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/glbx-mdp3-20250101-20251231.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst",
+     "sha256": "bef9d99093694d68d9034e052617413ab4c1aecacae3ede636cd33890fd5fa61",
+     "size": 3323239,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/glbx-mdp3-20260101-20260630.ohlcv-1m.dbn.zst"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/manifest.json",
+     "sha256": "f729b4e25de65079fc95c2760355890ffb93c533dc08c2d4061340904e163855",
+     "size": 5198,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MYM/raw_databento/metadata.json",
+     "sha256": "e07fcba8a7c893486aae20cc22dc65304f1247ac10768a1be2bdef98feb84db4",
+     "size": 1353,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/GLBX-20260805-RUC7SWQLL3/metadata.json"
+     ]
+    },
+    {
+     "archive_path": "MYM/roll_inputs/contract_schedule.csv",
+     "sha256": "c1130e63b73f9e50d90848692566e008452fb61e8a832159bd375ae73fff242a",
+     "size": 1546,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/authority_inputs_ny1800_v1/contract_schedule.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/roll_inputs/manifest.json",
+     "sha256": "103884c255f049e887ddb97746cbb449d51fbb18a351299f4472b1e87d76ebed",
+     "size": 1819,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/authority_inputs_ny1800_v1/manifest.json"
+     ]
+    },
+    {
+     "archive_path": "MYM/roll_inputs/roll_reference_schedule.csv",
+     "sha256": "011c07d1dff615ca5d111223dda1ba52368cbdb17500a3974b041676beb21ef4",
+     "size": 1305,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/authority_inputs_ny1800_v1/roll_reference_schedule.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/tv_daily/CBOT_MINI_MYM1!, 1D.csv",
+     "sha256": "43af9bc8560ea564089dcd4e7531f08efe4daceba76048b4423dc8070cedbde4",
+     "size": 66779,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/CBOT_MINI_MYM1!, 1D.csv"
+     ]
+    },
+    {
+     "archive_path": "MYM/tv_daily/CBOT_MINI_MYM1_1D_ohlc_only.csv",
+     "sha256": "6a66fa61889c4361af68f7e2ef757d473f187d64bf6b0bdb58b022604de43591",
+     "size": 63165,
+     "local_paths": [
+      "/home/test/Codex/factor_minier/data/official/MYM/CBOT_MINI_MYM1_1D_ohlc_only.csv"
+     ]
+    }
+   ]
+  }
+ }
+}

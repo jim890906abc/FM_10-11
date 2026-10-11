@@ -1,0 +1,250 @@
+{
+ "overlap": {
+  "RVM2305~ECF7304": {
+   "n_a": 474,
+   "n_b": 482,
+   "same_bar": 0,
+   "same_session_dir": 45,
+   "sessions_a": 230,
+   "sessions_b": 262,
+   "a_within_4bars_of_b": 73
+  },
+  "RVM2305~EVL7205": {
+   "n_a": 474,
+   "n_b": 154,
+   "same_bar": 3,
+   "same_session_dir": 28,
+   "sessions_a": 230,
+   "sessions_b": 154,
+   "a_within_4bars_of_b": 35
+  },
+  "ECF7304~EVL7205": {
+   "n_a": 482,
+   "n_b": 154,
+   "same_bar": 15,
+   "same_session_dir": 87,
+   "sessions_a": 262,
+   "sessions_b": 154,
+   "a_within_4bars_of_b": 85
+  }
+ },
+ "grid": {
+  "ECF effort<= 0.3 closepos<= 0.1": [
+   15,
+   0.408,
+   1.49
+  ],
+  "ECF effort<= 0.3 closepos<= 0.193": [
+   27,
+   0.504,
+   2.72
+  ],
+  "ECF effort<= 0.3 closepos<= 0.3": [
+   55,
+   0.402,
+   3.12
+  ],
+  "ECF effort<= 0.35 closepos<= 0.1": [
+   51,
+   0.182,
+   1.31
+  ],
+  "ECF effort<= 0.35 closepos<= 0.193": [
+   105,
+   0.187,
+   1.96
+  ],
+  "ECF effort<= 0.35 closepos<= 0.3": [
+   155,
+   0.144,
+   1.89
+  ],
+  "ECF effort<= 0.4012 closepos<= 0.1": [
+   128,
+   0.068,
+   0.85
+  ],
+  "ECF effort<= 0.4012 closepos<= 0.193": [
+   240,
+   0.137,
+   2.37
+  ],
+  "ECF effort<= 0.4012 closepos<= 0.3": [
+   336,
+   0.087,
+   1.8
+  ],
+  "ECF effort<= 0.45 closepos<= 0.1": [
+   282,
+   -0.008,
+   -0.17
+  ],
+  "ECF effort<= 0.45 closepos<= 0.193": [
+   490,
+   0.022,
+   0.58
+  ],
+  "ECF effort<= 0.45 closepos<= 0.3": [
+   621,
+   0.031,
+   0.89
+  ],
+  "ECF effort<= 0.5 closepos<= 0.1": [
+   513,
+   0.007,
+   0.21
+  ],
+  "ECF effort<= 0.5 closepos<= 0.193": [
+   799,
+   -0.01,
+   -0.36
+  ],
+  "ECF effort<= 0.5 closepos<= 0.3": [
+   975,
+   0.002,
+   0.09
+  ],
+  "ECF effort<= 0.6 closepos<= 0.1": [
+   748,
+   -0.039,
+   -1.41
+  ],
+  "ECF effort<= 0.6 closepos<= 0.193": [
+   1136,
+   -0.061,
+   -2.6
+  ],
+  "ECF effort<= 0.6 closepos<= 0.3": [
+   1340,
+   -0.051,
+   -2.29
+  ],
+  "ECF effort>= 0.0": [
+   240,
+   0.137,
+   2.37
+  ],
+  "ECF effort>= 0.1": [
+   240,
+   0.137,
+   2.37
+  ],
+  "ECF effort>= 0.146": [
+   240,
+   0.137,
+   2.37
+  ],
+  "ECF effort>= 0.2": [
+   238,
+   0.131,
+   2.25
+  ],
+  "EVL-like vol[1.2,2.2] spos[0.4159,0.6512] (no 1/day,cooldown)": [
+   247,
+   0.007,
+   0.11
+  ],
+  "EVL-like vol[1.2,2.2] spos[0.3,0.7] (no 1/day,cooldown)": [
+   351,
+   0.029,
+   0.55
+  ],
+  "EVL-like vol[1.2,2.2] spos[0.5,0.85] (no 1/day,cooldown)": [
+   344,
+   0.064,
+   1.31
+  ],
+  "EVL-like vol[1.2,2.2] spos[0.0,1.0] (no 1/day,cooldown)": [
+   600,
+   0.022,
+   0.56
+  ],
+  "EVL-like vol[1.491,2.1906] spos[0.4159,0.6512] (no 1/day,cooldown)": [
+   183,
+   0.112,
+   1.57
+  ],
+  "EVL-like vol[1.491,2.1906] spos[0.3,0.7] (no 1/day,cooldown)": [
+   271,
+   0.075,
+   1.25
+  ],
+  "EVL-like vol[1.491,2.1906] spos[0.5,0.85] (no 1/day,cooldown)": [
+   260,
+   0.1,
+   1.76
+  ],
+  "EVL-like vol[1.491,2.1906] spos[0.0,1.0] (no 1/day,cooldown)": [
+   499,
+   0.066,
+   1.52
+  ],
+  "EVL-like vol[1.5,3.0] spos[0.4159,0.6512] (no 1/day,cooldown)": [
+   245,
+   0.119,
+   1.89
+  ],
+  "EVL-like vol[1.5,3.0] spos[0.3,0.7] (no 1/day,cooldown)": [
+   360,
+   0.079,
+   1.48
+  ],
+  "EVL-like vol[1.5,3.0] spos[0.5,0.85] (no 1/day,cooldown)": [
+   329,
+   0.083,
+   1.58
+  ],
+  "EVL-like vol[1.5,3.0] spos[0.0,1.0] (no 1/day,cooldown)": [
+   623,
+   0.051,
+   1.25
+  ],
+  "EVL-like vol[1.8,2.5] spos[0.4159,0.6512] (no 1/day,cooldown)": [
+   147,
+   0.232,
+   2.81
+  ],
+  "EVL-like vol[1.8,2.5] spos[0.3,0.7] (no 1/day,cooldown)": [
+   233,
+   0.129,
+   1.91
+  ],
+  "EVL-like vol[1.8,2.5] spos[0.5,0.85] (no 1/day,cooldown)": [
+   210,
+   0.184,
+   2.82
+  ],
+  "EVL-like vol[1.8,2.5] spos[0.0,1.0] (no 1/day,cooldown)": [
+   462,
+   0.089,
+   1.88
+  ],
+  "EVL-like vol[1.491,99] spos[0.4159,0.6512] (no 1/day,cooldown)": [
+   295,
+   0.121,
+   2.08
+  ],
+  "EVL-like vol[1.491,99] spos[0.3,0.7] (no 1/day,cooldown)": [
+   423,
+   0.076,
+   1.53
+  ],
+  "EVL-like vol[1.491,99] spos[0.5,0.85] (no 1/day,cooldown)": [
+   371,
+   0.069,
+   1.39
+  ],
+  "EVL-like vol[1.491,99] spos[0.0,1.0] (no 1/day,cooldown)": [
+   704,
+   0.03,
+   0.79
+  ]
+ },
+ "effort_pct": [
+  0.3613386552511831,
+  0.41589588561530355,
+  0.4723470484497406,
+  0.526779585617941,
+  0.5775899914162188
+ ]
+}
