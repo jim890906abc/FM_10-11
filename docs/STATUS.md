@@ -35,6 +35,7 @@
    - 全尺寸 NQ、ES、YM、RTY、GC、CL 的 Databento `ohlcv-1m`，2010-06 起到最新（研究用；Standard 方案含 16 年 L0）。
    - 微型 MNQ、MES、MYM、M2K、MGC、MCL 的 `ohlcv-1m` 補到最新（現有數據只到 2026-06-30）。
    - 微型合約最近 1 年的 `tbbo`（或 `mbp-1`）與 `trades`（成本與滑價校準）。
+   - **（T-114 用）MNQ、MCL 前月合約 2026-06-30 起到最新的 `ohlcv-1m`**，用來重播舊 FM 前測策略、判斷它們是真的不行還是前測沒照策略走。
    - 每批數據附 `metadata.json`、`condition.json`；放進 Google Drive 後，主 session 會建 `data_manifest/` 與下載驗證。
 
 3. **先導測試沒有生命跡象後的方向**：主 session 提議 [ADR-0004](decisions/0004-search-with-target-level-threshold.md)（用目標等級門檻重新開放 Factor Minier 式大規模搜尋，與機制家族並行）＋第二輪先導；工程任務 T-101～T-106 不受影響，照常平行進行。
